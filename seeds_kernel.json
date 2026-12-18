@@ -1,0 +1,6822 @@
+{
+ "shap": "0.53.0",
+ "seeds": 3,
+ "models": [
+  "SVM-RBF",
+  "kNN5"
+ ],
+ "nsamples": 500,
+ "max_windows": 400,
+ "kernel_windows": 150,
+ "runs": {
+  "7->14": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.226,
+      "shifted (load 3)": 0.296,
+      "shifted (loads 0-2)": 0.247
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.944,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.326,
+      "shifted (load 3)": 0.309,
+      "shifted (loads 0-2)": 0.338
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.196,
+      "shifted (load 3)": -0.309,
+      "shifted (loads 0-2)": -0.365
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.932,
+       "InnerRace": 0.712,
+       "Ball": 0.379,
+       "OuterRace@6": 0.877
+      },
+      "shifted (load 3)": {
+       "Normal": 0.918,
+       "InnerRace": 0.612,
+       "Ball": 0.312,
+       "OuterRace@6": 0.817
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.909,
+       "InnerRace": 0.631,
+       "Ball": 0.426,
+       "OuterRace@6": 0.849
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.956,
+      "shifted (load 3)": 0.97,
+      "shifted (loads 0-2)": 0.961
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.944,
+      "shifted (load 3)": 0.951,
+      "shifted (loads 0-2)": 0.945
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.073,
+       0.335
+      ],
+      "shifted (load 3)": [
+       -0.089,
+       1.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.123,
+       0.242
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 103,
+      "shifted (load 3)": 68,
+      "shifted (loads 0-2)": 100
+     },
+     "missed_faults": {
+      "shifted (all loads)": 82,
+      "shifted (load 3)": 51,
+      "shifted (loads 0-2)": 77
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.236,
+      "shifted (load 3)": 0.363,
+      "shifted (loads 0-2)": 0.213
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.862,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.491,
+      "shifted (load 3)": 0.568,
+      "shifted (loads 0-2)": 0.474
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.364,
+      "shifted (load 3)": -0.252,
+      "shifted (loads 0-2)": -0.364
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.915,
+       "InnerRace": 0.568,
+       "Ball": 0.732,
+       "OuterRace@6": 0.897
+      },
+      "shifted (load 3)": {
+       "Normal": 0.897,
+       "InnerRace": 0.556,
+       "Ball": 0.829,
+       "OuterRace@6": 0.935
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.932,
+       "InnerRace": 0.506,
+       "Ball": 0.721,
+       "OuterRace@6": 0.924
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.969,
+      "shifted (load 3)": 0.98,
+      "shifted (loads 0-2)": 0.985
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.911,
+      "shifted (load 3)": 0.948,
+      "shifted (loads 0-2)": 0.99
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.0,
+       0.354
+      ],
+      "shifted (load 3)": [
+       -0.017,
+       1.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.017,
+       0.097
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 98,
+      "shifted (load 3)": 53,
+      "shifted (loads 0-2)": 98
+     },
+     "missed_faults": {
+      "shifted (all loads)": 69,
+      "shifted (load 3)": 46,
+      "shifted (loads 0-2)": 70
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.216,
+      "shifted (load 3)": 0.323,
+      "shifted (loads 0-2)": 0.231
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.894,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.426,
+      "shifted (load 3)": 0.512,
+      "shifted (loads 0-2)": 0.426
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.252,
+      "shifted (load 3)": -0.253,
+      "shifted (loads 0-2)": -0.367
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.924,
+       "InnerRace": 0.821,
+       "Ball": 0.4,
+       "OuterRace@6": 0.846
+      },
+      "shifted (load 3)": {
+       "Normal": 0.897,
+       "InnerRace": 0.762,
+       "Ball": 0.485,
+       "OuterRace@6": 0.784
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.9,
+       "InnerRace": 0.721,
+       "Ball": 0.515,
+       "OuterRace@6": 0.79
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.986,
+      "shifted (load 3)": 0.99,
+      "shifted (loads 0-2)": 0.99
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.928,
+      "shifted (load 3)": 0.953,
+      "shifted (loads 0-2)": 0.972
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.009,
+       0.488
+      ],
+      "shifted (load 3)": [
+       0.0,
+       1.0
+      ],
+      "shifted (loads 0-2)": [
+       0.0,
+       0.421
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 106,
+      "shifted (load 3)": 63,
+      "shifted (loads 0-2)": 99
+     },
+     "missed_faults": {
+      "shifted (all loads)": 87,
+      "shifted (load 3)": 50,
+      "shifted (loads 0-2)": 74
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.594,
+      "shifted (load 3)": 0.58,
+      "shifted (loads 0-2)": 0.545
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.918,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.15,
+      "shifted (load 3)": 0.247,
+      "shifted (loads 0-2)": 0.106
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.364,
+      "shifted (load 3)": -0.42,
+      "shifted (loads 0-2)": -0.364
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.947,
+       "InnerRace": 0.671,
+       "Ball": 0.465,
+       "OuterRace@6": 0.668
+      },
+      "shifted (load 3)": {
+       "Normal": 0.903,
+       "InnerRace": 0.521,
+       "Ball": 0.306,
+       "OuterRace@6": 0.668
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.953,
+       "InnerRace": 0.656,
+       "Ball": 0.55,
+       "OuterRace@6": 0.838
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.487,
+      "shifted (load 3)": 0.653,
+      "shifted (loads 0-2)": 0.589
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.615,
+      "shifted (load 3)": 0.6,
+      "shifted (loads 0-2)": 0.635
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.503,
+       0.137
+      ],
+      "shifted (load 3)": [
+       -0.636,
+       0.384
+      ],
+      "shifted (loads 0-2)": [
+       -0.447,
+       0.202
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 59,
+      "shifted (load 3)": 42,
+      "shifted (loads 0-2)": 68
+     },
+     "missed_faults": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.521,
+      "shifted (load 3)": 0.713,
+      "shifted (loads 0-2)": 0.514
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.891,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.247,
+      "shifted (load 3)": 0.474,
+      "shifted (loads 0-2)": 0.247
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.308,
+      "shifted (load 3)": -0.42,
+      "shifted (loads 0-2)": -0.364
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.912,
+       "InnerRace": 0.526,
+       "Ball": 0.503,
+       "OuterRace@6": 0.597
+      },
+      "shifted (load 3)": {
+       "Normal": 0.894,
+       "InnerRace": 0.626,
+       "Ball": 0.6,
+       "OuterRace@6": 0.359
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.926,
+       "InnerRace": 0.556,
+       "Ball": 0.482,
+       "OuterRace@6": 0.765
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.574,
+      "shifted (load 3)": 0.664,
+      "shifted (loads 0-2)": 0.648
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.593,
+      "shifted (load 3)": 0.618,
+      "shifted (loads 0-2)": 0.613
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.487,
+       0.195
+      ],
+      "shifted (load 3)": [
+       -0.524,
+       0.252
+      ],
+      "shifted (loads 0-2)": [
+       -0.5,
+       0.283
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 70,
+      "shifted (load 3)": 23,
+      "shifted (loads 0-2)": 67
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.581,
+      "shifted (load 3)": 0.66,
+      "shifted (loads 0-2)": 0.58
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.962,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.135,
+      "shifted (load 3)": 0.341,
+      "shifted (loads 0-2)": 0.203
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.364,
+      "shifted (load 3)": -0.421,
+      "shifted (loads 0-2)": -0.308
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.941,
+       "InnerRace": 0.576,
+       "Ball": 0.482,
+       "OuterRace@6": 0.388
+      },
+      "shifted (load 3)": {
+       "Normal": 0.944,
+       "InnerRace": 0.547,
+       "Ball": 0.45,
+       "OuterRace@6": 0.476
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.965,
+       "InnerRace": 0.518,
+       "Ball": 0.512,
+       "OuterRace@6": 0.562
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.546,
+      "shifted (load 3)": 0.734,
+      "shifted (loads 0-2)": 0.561
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.622,
+      "shifted (load 3)": 0.58,
+      "shifted (loads 0-2)": 0.556
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.507,
+       0.207
+      ],
+      "shifted (load 3)": [
+       -0.453,
+       0.462
+      ],
+      "shifted (loads 0-2)": [
+       -0.493,
+       0.266
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 62,
+      "shifted (load 3)": 31,
+      "shifted (loads 0-2)": 59
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  },
+  "7->21": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.67,
+      "shifted (load 3)": 0.77,
+      "shifted (loads 0-2)": 0.615
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.994,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.306,
+      "shifted (load 3)": 0.529,
+      "shifted (loads 0-2)": 0.312
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.42,
+      "shifted (load 3)": -0.365,
+      "shifted (loads 0-2)": -0.42
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.932,
+       "InnerRace": 0.206,
+       "Ball": 0.652,
+       "OuterRace@6": 0.621
+      },
+      "shifted (load 3)": {
+       "Normal": 0.915,
+       "InnerRace": 0.286,
+       "Ball": 0.69,
+       "OuterRace@6": 0.618
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.941,
+       "InnerRace": 0.13,
+       "Ball": 0.664,
+       "OuterRace@6": 0.571
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.849,
+      "shifted (load 3)": 0.908,
+      "shifted (loads 0-2)": 0.873
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.831,
+      "shifted (load 3)": 0.853,
+      "shifted (loads 0-2)": 0.876
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.245,
+       0.214
+      ],
+      "shifted (load 3)": [
+       0.022,
+       0.342
+      ],
+      "shifted (loads 0-2)": [
+       -0.187,
+       0.172
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 40,
+      "shifted (load 3)": 19,
+      "shifted (loads 0-2)": 48
+     },
+     "missed_faults": {
+      "shifted (all loads)": 36,
+      "shifted (load 3)": 19,
+      "shifted (loads 0-2)": 43
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.644,
+      "shifted (load 3)": 0.757,
+      "shifted (loads 0-2)": 0.625
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.944,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.735,
+      "shifted (load 3)": 0.665,
+      "shifted (loads 0-2)": 0.615
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.308,
+      "shifted (load 3)": -0.365,
+      "shifted (loads 0-2)": -0.421
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.882,
+       "InnerRace": -0.126,
+       "Ball": 0.853,
+       "OuterRace@6": 0.656
+      },
+      "shifted (load 3)": {
+       "Normal": 0.879,
+       "InnerRace": -0.065,
+       "Ball": 0.933,
+       "OuterRace@6": 0.588
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.903,
+       "InnerRace": -0.079,
+       "Ball": 0.653,
+       "OuterRace@6": 0.626
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.923,
+      "shifted (load 3)": 0.972,
+      "shifted (loads 0-2)": 0.9
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.848,
+      "shifted (load 3)": 0.879,
+      "shifted (loads 0-2)": 0.871
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.001,
+       0.194
+      ],
+      "shifted (load 3)": [
+       0.011,
+       0.371
+      ],
+      "shifted (loads 0-2)": [
+       -0.148,
+       0.278
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 45,
+      "shifted (load 3)": 16,
+      "shifted (loads 0-2)": 48
+     },
+     "missed_faults": {
+      "shifted (all loads)": 41,
+      "shifted (load 3)": 16,
+      "shifted (loads 0-2)": 41
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.656,
+      "shifted (load 3)": 0.798,
+      "shifted (loads 0-2)": 0.616
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.821,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.641,
+      "shifted (load 3)": 0.718,
+      "shifted (loads 0-2)": 0.488
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.42,
+      "shifted (load 3)": -0.309,
+      "shifted (loads 0-2)": -0.364
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.924,
+       "InnerRace": 0.024,
+       "Ball": 0.656,
+       "OuterRace@6": 0.82
+      },
+      "shifted (load 3)": {
+       "Normal": 0.903,
+       "InnerRace": -0.118,
+       "Ball": 0.712,
+       "OuterRace@6": 0.799
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.903,
+       "InnerRace": 0.012,
+       "Ball": 0.624,
+       "OuterRace@6": 0.774
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.942,
+      "shifted (load 3)": 0.999,
+      "shifted (loads 0-2)": 0.96
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.835,
+      "shifted (load 3)": 0.841,
+      "shifted (loads 0-2)": 0.82
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.038,
+       0.424
+      ],
+      "shifted (load 3)": [
+       0.032,
+       0.601
+      ],
+      "shifted (loads 0-2)": [
+       -0.018,
+       0.414
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 46,
+      "shifted (load 3)": 16,
+      "shifted (loads 0-2)": 55
+     },
+     "missed_faults": {
+      "shifted (all loads)": 40,
+      "shifted (load 3)": 16,
+      "shifted (loads 0-2)": 50
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.945,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.934
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.941,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.132,
+      "shifted (load 3)": 0.453,
+      "shifted (loads 0-2)": 0.215
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.42,
+      "shifted (load 3)": -0.313,
+      "shifted (loads 0-2)": -0.421
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.932,
+       "InnerRace": 0.574,
+       "Ball": 0.747,
+       "OuterRace@6": 0.376
+      },
+      "shifted (load 3)": {
+       "Normal": 0.885,
+       "InnerRace": 0.174,
+       "Ball": 0.846,
+       "OuterRace@6": 0.518
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.962,
+       "InnerRace": 0.512,
+       "Ball": 0.865,
+       "OuterRace@6": 0.379
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.503,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.554
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.723,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.69
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.799,
+       0.144
+      ],
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": [
+       -0.659,
+       0.182
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 8,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 9
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.962,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.935
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.903,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.456,
+      "shifted (load 3)": 0.494,
+      "shifted (loads 0-2)": 0.471
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.308,
+      "shifted (load 3)": -0.313,
+      "shifted (loads 0-2)": -0.421
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.935,
+       "InnerRace": 0.521,
+       "Ball": 0.906,
+       "OuterRace@6": 0.553
+      },
+      "shifted (load 3)": {
+       "Normal": 0.85,
+       "InnerRace": 0.074,
+       "Ball": 0.945,
+       "OuterRace@6": 0.459
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.929,
+       "InnerRace": 0.665,
+       "Ball": 0.862,
+       "OuterRace@6": 0.526
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.567,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.586
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.561,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.867
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.477,
+       0.283
+      ],
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": [
+       -0.744,
+       0.04
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 6,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 9
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.944,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.958
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.988,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.426,
+      "shifted (load 3)": 0.5,
+      "shifted (loads 0-2)": 0.25
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.421,
+      "shifted (load 3)": -0.313,
+      "shifted (loads 0-2)": -0.252
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.941,
+       "InnerRace": 0.521,
+       "Ball": 0.894,
+       "OuterRace@6": 0.35
+      },
+      "shifted (load 3)": {
+       "Normal": 0.894,
+       "InnerRace": 0.121,
+       "Ball": 0.781,
+       "OuterRace@6": 0.535
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.894,
+       "InnerRace": 0.438,
+       "Ball": 0.871,
+       "OuterRace@6": 0.429
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.617,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.583
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.715,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": 0.716
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.484,
+       0.249
+      ],
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": [
+       -0.712,
+       0.272
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 8,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 6
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  },
+  "14->7": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 0.797,
+      "shifted (all loads)": 0.368,
+      "shifted (load 3)": 0.346,
+      "shifted (loads 0-2)": 0.371
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.979,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.4,
+      "shifted (load 3)": 0.55,
+      "shifted (loads 0-2)": 0.418
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.516,
+      "shifted (load 3)": -0.537,
+      "shifted (loads 0-2)": -0.537
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.9,
+       "InnerRace": 0.379,
+       "Ball": 0.652,
+       "OuterRace@6": -0.112
+      },
+      "shifted (load 3)": {
+       "Normal": 0.885,
+       "InnerRace": 0.397,
+       "Ball": 0.732,
+       "OuterRace@6": -0.074
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.888,
+       "InnerRace": 0.521,
+       "Ball": 0.701,
+       "OuterRace@6": -0.112
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.904,
+      "shifted (load 3)": 0.976,
+      "shifted (loads 0-2)": 0.891
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.018,
+       0.258
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.049
+      ],
+      "shifted (loads 0-2)": [
+       0.0,
+       0.341
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 76,
+      "shifted (load 3)": 51,
+      "shifted (loads 0-2)": 68
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.726,
+      "shifted (all loads)": 0.382,
+      "shifted (load 3)": 0.364,
+      "shifted (loads 0-2)": 0.376
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.912,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.494,
+      "shifted (load 3)": 0.544,
+      "shifted (loads 0-2)": 0.465
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.571,
+      "shifted (load 3)": -0.571,
+      "shifted (loads 0-2)": -0.571
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.979,
+       "InnerRace": 0.447,
+       "Ball": 0.671,
+       "OuterRace@6": -0.353
+      },
+      "shifted (load 3)": {
+       "Normal": 0.976,
+       "InnerRace": 0.576,
+       "Ball": 0.735,
+       "OuterRace@6": -0.303
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.979,
+       "InnerRace": 0.379,
+       "Ball": 0.674,
+       "OuterRace@6": -0.394
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.959,
+      "shifted (load 3)": 0.991,
+      "shifted (loads 0-2)": 0.911
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.005,
+       0.174
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.027
+      ],
+      "shifted (loads 0-2)": [
+       0.0,
+       0.303
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 64,
+      "shifted (load 3)": 45,
+      "shifted (loads 0-2)": 71
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.781,
+      "shifted (all loads)": 0.348,
+      "shifted (load 3)": 0.386,
+      "shifted (loads 0-2)": 0.376
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 12,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.894,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.553,
+      "shifted (load 3)": 0.747,
+      "shifted (loads 0-2)": 0.644
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.59,
+      "shifted (load 3)": -0.57,
+      "shifted (loads 0-2)": -0.59
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.938,
+       "InnerRace": 0.409,
+       "Ball": 0.715,
+       "OuterRace@6": -0.385
+      },
+      "shifted (load 3)": {
+       "Normal": 0.938,
+       "InnerRace": 0.306,
+       "Ball": 0.747,
+       "OuterRace@6": -0.338
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.921,
+       "InnerRace": 0.156,
+       "Ball": 0.662,
+       "OuterRace@6": -0.388
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.921,
+      "shifted (load 3)": 0.979,
+      "shifted (loads 0-2)": 0.885
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.0,
+       0.316
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.055
+      ],
+      "shifted (loads 0-2)": [
+       0.0,
+       0.367
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 80,
+      "shifted (load 3)": 42,
+      "shifted (loads 0-2)": 67
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.368,
+      "shifted (load 3)": 0.346,
+      "shifted (loads 0-2)": 0.371
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.95,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.435,
+      "shifted (load 3)": 0.538,
+      "shifted (loads 0-2)": 0.512
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.574,
+      "shifted (load 3)": -0.574,
+      "shifted (loads 0-2)": -0.621
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.935,
+       "InnerRace": 0.45,
+       "Ball": 0.644,
+       "OuterRace@6": 0.021
+      },
+      "shifted (load 3)": {
+       "Normal": 0.947,
+       "InnerRace": 0.621,
+       "Ball": 0.65,
+       "OuterRace@6": -0.047
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.947,
+       "InnerRace": 0.579,
+       "Ball": 0.697,
+       "OuterRace@6": 0.044
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.559,
+      "shifted (load 3)": 0.618,
+      "shifted (loads 0-2)": 0.537
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.36,
+       0.493
+      ],
+      "shifted (load 3)": [
+       0.239,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       0.406,
+       0.5
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 76,
+      "shifted (load 3)": 51,
+      "shifted (loads 0-2)": 68
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.382,
+      "shifted (load 3)": 0.364,
+      "shifted (loads 0-2)": 0.376
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.941,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.438,
+      "shifted (load 3)": 0.444,
+      "shifted (loads 0-2)": 0.362
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.575,
+      "shifted (load 3)": -0.575,
+      "shifted (loads 0-2)": -0.575
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.932,
+       "InnerRace": 0.553,
+       "Ball": 0.706,
+       "OuterRace@6": -0.194
+      },
+      "shifted (load 3)": {
+       "Normal": 0.953,
+       "InnerRace": 0.476,
+       "Ball": 0.75,
+       "OuterRace@6": -0.126
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.935,
+       "InnerRace": 0.621,
+       "Ball": 0.579,
+       "OuterRace@6": -0.238
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.539,
+      "shifted (load 3)": 0.6,
+      "shifted (loads 0-2)": 0.514
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.431,
+       0.488
+      ],
+      "shifted (load 3)": [
+       0.327,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       0.46,
+       0.5
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 64,
+      "shifted (load 3)": 45,
+      "shifted (loads 0-2)": 71
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.946,
+      "shifted (all loads)": 0.348,
+      "shifted (load 3)": 0.386,
+      "shifted (loads 0-2)": 0.376
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 12,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.918,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.447,
+      "shifted (load 3)": 0.6,
+      "shifted (loads 0-2)": 0.462
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.328,
+      "shifted (load 3)": -0.328,
+      "shifted (loads 0-2)": -0.426
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.965,
+       "InnerRace": 0.512,
+       "Ball": 0.55,
+       "OuterRace@6": -0.421
+      },
+      "shifted (load 3)": {
+       "Normal": 0.956,
+       "InnerRace": 0.474,
+       "Ball": 0.694,
+       "OuterRace@6": -0.421
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.938,
+       "InnerRace": 0.485,
+       "Ball": 0.565,
+       "OuterRace@6": -0.353
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 1.0,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 1.0
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.519,
+      "shifted (load 3)": 0.607,
+      "shifted (loads 0-2)": 0.515
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.438,
+       0.5
+      ],
+      "shifted (load 3)": [
+       0.295,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       0.462,
+       0.5
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 80,
+      "shifted (load 3)": 42,
+      "shifted (loads 0-2)": 67
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  },
+  "14->21": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 0.719,
+      "shifted (all loads)": 0.343,
+      "shifted (load 3)": 0.397,
+      "shifted (loads 0-2)": 0.345
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.882,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.088,
+      "shifted (load 3)": 0.753,
+      "shifted (loads 0-2)": 0.315
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.486,
+      "shifted (load 3)": -0.432,
+      "shifted (loads 0-2)": -0.538
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.888,
+       "InnerRace": 0.459,
+       "Ball": 0.903,
+       "OuterRace@6": 0.003
+      },
+      "shifted (load 3)": {
+       "Normal": 0.891,
+       "InnerRace": 0.276,
+       "Ball": 0.962,
+       "OuterRace@6": -0.106
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.876,
+       "InnerRace": 0.491,
+       "Ball": 0.906,
+       "OuterRace@6": 0.091
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.97,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.955
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.903,
+      "shifted (load 3)": 0.982,
+      "shifted (loads 0-2)": 0.905
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.065,
+       0.64
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.071
+      ],
+      "shifted (loads 0-2)": [
+       -0.111,
+       0.554
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 88,
+      "shifted (load 3)": 39,
+      "shifted (loads 0-2)": 72
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.829,
+      "shifted (all loads)": 0.344,
+      "shifted (load 3)": 0.389,
+      "shifted (loads 0-2)": 0.344
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.959,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.1,
+      "shifted (load 3)": 0.606,
+      "shifted (loads 0-2)": 0.124
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.517,
+      "shifted (load 3)": -0.329,
+      "shifted (loads 0-2)": -0.376
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.959,
+       "InnerRace": 0.265,
+       "Ball": 0.794,
+       "OuterRace@6": -0.359
+      },
+      "shifted (load 3)": {
+       "Normal": 0.962,
+       "InnerRace": 0.374,
+       "Ball": 0.721,
+       "OuterRace@6": -0.347
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.974,
+       "InnerRace": 0.318,
+       "Ball": 0.765,
+       "OuterRace@6": -0.447
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.957,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.939
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.921,
+      "shifted (load 3)": 0.982,
+      "shifted (loads 0-2)": 0.92
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.1,
+       0.455
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.08
+      ],
+      "shifted (loads 0-2)": [
+       -0.132,
+       0.432
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 87,
+      "shifted (load 3)": 40,
+      "shifted (loads 0-2)": 80
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.749,
+      "shifted (all loads)": 0.338,
+      "shifted (load 3)": 0.382,
+      "shifted (loads 0-2)": 0.356
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.932,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.362,
+      "shifted (load 3)": 0.818,
+      "shifted (loads 0-2)": 0.632
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.346,
+      "shifted (load 3)": -0.167,
+      "shifted (loads 0-2)": -0.318
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.935,
+       "InnerRace": 0.488,
+       "Ball": 0.912,
+       "OuterRace@6": -0.268
+      },
+      "shifted (load 3)": {
+       "Normal": 0.935,
+       "InnerRace": 0.459,
+       "Ball": 0.889,
+       "OuterRace@6": -0.141
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.941,
+       "InnerRace": 0.474,
+       "Ball": 0.871,
+       "OuterRace@6": -0.335
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.968,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.925
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.892,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.905
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.041,
+       0.491
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.211,
+       0.375
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 89,
+      "shifted (load 3)": 41,
+      "shifted (loads 0-2)": 76
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 0.966,
+      "shifted (all loads)": 0.369,
+      "shifted (load 3)": 0.424,
+      "shifted (loads 0-2)": 0.346
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.929,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.009,
+      "shifted (load 3)": 0.424,
+      "shifted (loads 0-2)": 0.282
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.623,
+      "shifted (load 3)": 0.194,
+      "shifted (loads 0-2)": 0.32
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.959,
+       "InnerRace": 0.2,
+       "Ball": 0.859,
+       "OuterRace@6": 0.091
+      },
+      "shifted (load 3)": {
+       "Normal": 0.95,
+       "InnerRace": 0.168,
+       "Ball": 0.944,
+       "OuterRace@6": -0.168
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.968,
+       "InnerRace": 0.059,
+       "Ball": 0.838,
+       "OuterRace@6": 0.082
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.947,
+      "shifted (load 3)": 0.999,
+      "shifted (loads 0-2)": 0.936
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.843,
+      "shifted (load 3)": 0.966,
+      "shifted (loads 0-2)": 0.884
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       0.01,
+       0.264
+      ],
+      "shifted (load 3)": [
+       0.003,
+       0.803
+      ],
+      "shifted (loads 0-2)": [
+       -0.147,
+       0.16
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 86,
+      "shifted (load 3)": 38,
+      "shifted (loads 0-2)": 73
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.974,
+      "shifted (all loads)": 0.384,
+      "shifted (load 3)": 0.413,
+      "shifted (loads 0-2)": 0.351
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.947,
+     "global_shap_rho": {
+      "shifted (all loads)": -0.224,
+      "shifted (load 3)": 0.365,
+      "shifted (loads 0-2)": -0.015
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.555,
+      "shifted (load 3)": 0.142,
+      "shifted (loads 0-2)": 0.003
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.944,
+       "InnerRace": 0.215,
+       "Ball": 0.8,
+       "OuterRace@6": -0.224
+      },
+      "shifted (load 3)": {
+       "Normal": 0.962,
+       "InnerRace": 0.141,
+       "Ball": 0.747,
+       "OuterRace@6": -0.468
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.938,
+       "InnerRace": 0.135,
+       "Ball": 0.756,
+       "OuterRace@6": -0.394
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.932,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.901
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.834,
+      "shifted (load 3)": 0.98,
+      "shifted (loads 0-2)": 0.887
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.014,
+       0.24
+      ],
+      "shifted (load 3)": [
+       0.004,
+       0.821
+      ],
+      "shifted (loads 0-2)": [
+       -0.205,
+       0.095
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 83,
+      "shifted (load 3)": 39,
+      "shifted (loads 0-2)": 79
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.953,
+      "shifted (all loads)": 0.34,
+      "shifted (load 3)": 0.384,
+      "shifted (loads 0-2)": 0.359
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.962,
+     "global_shap_rho": {
+      "shifted (all loads)": -0.032,
+      "shifted (load 3)": 0.526,
+      "shifted (loads 0-2)": 0.282
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.016,
+      "shifted (load 3)": 0.154,
+      "shifted (loads 0-2)": 0.156
+     },
+     "top3": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.976,
+       "InnerRace": 0.018,
+       "Ball": 0.721,
+       "OuterRace@6": -0.4
+      },
+      "shifted (load 3)": {
+       "Normal": 0.959,
+       "InnerRace": -0.091,
+       "Ball": 0.818,
+       "OuterRace@6": -0.329
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.921,
+       "InnerRace": 0.044,
+       "Ball": 0.629,
+       "OuterRace@6": -0.421
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.925,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.903
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.895,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.814
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.118,
+       0.099
+      ],
+      "shifted (load 3)": [
+       0.0,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.128,
+       0.266
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 89,
+      "shifted (load 3)": 41,
+      "shifted (loads 0-2)": 76
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  },
+  "21->7": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.433,
+      "shifted (load 3)": 0.388,
+      "shifted (loads 0-2)": 0.421
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 1.0,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.803,
+      "shifted (load 3)": 0.809,
+      "shifted (loads 0-2)": 0.832
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.125,
+      "shifted (load 3)": -0.285,
+      "shifted (loads 0-2)": -0.035
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.976,
+       "InnerRace": 0.441,
+       "Ball": 0.457,
+       "OuterRace@6": 0.752
+      },
+      "shifted (load 3)": {
+       "Normal": 0.965,
+       "InnerRace": 0.493,
+       "Ball": 0.466,
+       "OuterRace@6": 0.584
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.949,
+       "InnerRace": 0.364,
+       "Ball": 0.466,
+       "OuterRace@6": 0.788
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.892,
+      "shifted (load 3)": 0.937,
+      "shifted (loads 0-2)": 0.922
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.946,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.994
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.246,
+       0.139
+      ],
+      "shifted (load 3)": [
+       -0.688,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.323,
+       0.016
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 74,
+      "shifted (load 3)": 42,
+      "shifted (loads 0-2)": 60
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.393,
+      "shifted (load 3)": 0.37,
+      "shifted (loads 0-2)": 0.419
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.888,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.709,
+      "shifted (load 3)": 0.871,
+      "shifted (loads 0-2)": 0.744
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.009,
+      "shifted (load 3)": -0.142,
+      "shifted (loads 0-2)": -0.069
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.797,
+       "InnerRace": 0.609,
+       "Ball": 0.33,
+       "OuterRace@6": 0.609
+      },
+      "shifted (load 3)": {
+       "Normal": 0.806,
+       "InnerRace": 0.465,
+       "Ball": 0.357,
+       "OuterRace@6": 0.406
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.876,
+       "InnerRace": 0.659,
+       "Ball": 0.357,
+       "OuterRace@6": 0.632
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.662,
+      "shifted (load 3)": 0.858,
+      "shifted (loads 0-2)": 0.728
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.976,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.959
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.696,
+       -0.039
+      ],
+      "shifted (load 3)": [
+       -0.928,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.736,
+       0.004
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 81,
+      "shifted (load 3)": 52,
+      "shifted (loads 0-2)": 70
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.413,
+      "shifted (load 3)": 0.363,
+      "shifted (loads 0-2)": 0.451
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.838,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.788,
+      "shifted (load 3)": 0.741,
+      "shifted (loads 0-2)": 0.847
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.42,
+      "shifted (load 3)": -0.428,
+      "shifted (loads 0-2)": -0.42
+     },
+     "top3": {
+      "shifted (all loads)": 3,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 3
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.935,
+       "InnerRace": 0.488,
+       "Ball": 0.416,
+       "OuterRace@6": 0.765
+      },
+      "shifted (load 3)": {
+       "Normal": 0.944,
+       "InnerRace": 0.224,
+       "Ball": 0.447,
+       "OuterRace@6": 0.723
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.918,
+       "InnerRace": 0.459,
+       "Ball": 0.425,
+       "OuterRace@6": 0.759
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.802,
+      "shifted (load 3)": 0.905,
+      "shifted (loads 0-2)": 0.873
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.97,
+      "shifted (load 3)": 1.0,
+      "shifted (loads 0-2)": 0.949
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.537,
+       0.025
+      ],
+      "shifted (load 3)": [
+       -0.958,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.556,
+       0.15
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 72,
+      "shifted (load 3)": 52,
+      "shifted (loads 0-2)": 60
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.397,
+      "shifted (load 3)": 0.394,
+      "shifted (loads 0-2)": 0.416
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.912,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.576,
+      "shifted (load 3)": 0.75,
+      "shifted (loads 0-2)": 0.662
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.179,
+      "shifted (load 3)": -0.18,
+      "shifted (loads 0-2)": -0.136
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.906,
+       "InnerRace": 0.524,
+       "Ball": 0.45,
+       "OuterRace@6": 0.729
+      },
+      "shifted (load 3)": {
+       "Normal": 0.918,
+       "InnerRace": 0.644,
+       "Ball": 0.436,
+       "OuterRace@6": 0.544
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.915,
+       "InnerRace": 0.453,
+       "Ball": 0.368,
+       "OuterRace@6": 0.703
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.89,
+      "shifted (load 3)": 0.869,
+      "shifted (loads 0-2)": 0.926
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.747,
+      "shifted (load 3)": 0.643,
+      "shifted (loads 0-2)": 0.672
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.087,
+       0.31
+      ],
+      "shifted (load 3)": [
+       -0.255,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       -0.038,
+       0.399
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 79,
+      "shifted (load 3)": 42,
+      "shifted (loads 0-2)": 61
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.388,
+      "shifted (load 3)": 0.385,
+      "shifted (loads 0-2)": 0.379
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.882,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.612,
+      "shifted (load 3)": 0.824,
+      "shifted (loads 0-2)": 0.606
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.028,
+      "shifted (load 3)": 0.084,
+      "shifted (loads 0-2)": 0.028
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.818,
+       "InnerRace": 0.476,
+       "Ball": 0.421,
+       "OuterRace@6": 0.503
+      },
+      "shifted (load 3)": {
+       "Normal": 0.774,
+       "InnerRace": 0.418,
+       "Ball": 0.422,
+       "OuterRace@6": 0.515
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.829,
+       "InnerRace": 0.347,
+       "Ball": 0.4,
+       "OuterRace@6": 0.638
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.576,
+      "shifted (load 3)": 0.818,
+      "shifted (loads 0-2)": 0.672
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.711,
+      "shifted (load 3)": 0.731,
+      "shifted (loads 0-2)": 0.713
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.611,
+       0.146
+      ],
+      "shifted (load 3)": [
+       -0.713,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       -0.619,
+       0.231
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 83,
+      "shifted (load 3)": 52,
+      "shifted (loads 0-2)": 75
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.392,
+      "shifted (load 3)": 0.378,
+      "shifted (loads 0-2)": 0.39
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.8,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.582,
+      "shifted (load 3)": 0.647,
+      "shifted (loads 0-2)": 0.638
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": null,
+      "shifted (load 3)": null,
+      "shifted (loads 0-2)": null
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.926,
+       "InnerRace": 0.659,
+       "Ball": 0.362,
+       "OuterRace@6": 0.535
+      },
+      "shifted (load 3)": {
+       "Normal": 0.894,
+       "InnerRace": 0.703,
+       "Ball": 0.416,
+       "OuterRace@6": 0.706
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.926,
+       "InnerRace": 0.656,
+       "Ball": 0.359,
+       "OuterRace@6": 0.403
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.629,
+      "shifted (load 3)": 0.853,
+      "shifted (loads 0-2)": 0.618
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.667,
+      "shifted (load 3)": 0.702,
+      "shifted (loads 0-2)": 0.669
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.581,
+       0.275
+      ],
+      "shifted (load 3)": [
+       -0.646,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       -0.629,
+       0.227
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 75,
+      "shifted (load 3)": 52,
+      "shifted (loads 0-2)": 65
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  },
+  "21->14": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.396,
+      "shifted (load 3)": 0.385,
+      "shifted (loads 0-2)": 0.383
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.982,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.315,
+      "shifted (load 3)": 0.615,
+      "shifted (loads 0-2)": 0.597
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.328,
+      "shifted (load 3)": 0.212,
+      "shifted (loads 0-2)": 0.096
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.962,
+       "InnerRace": 0.371,
+       "Ball": 0.588,
+       "OuterRace@6": 0.561
+      },
+      "shifted (load 3)": {
+       "Normal": 0.965,
+       "InnerRace": 0.547,
+       "Ball": 0.668,
+       "OuterRace@6": 0.561
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.943,
+       "InnerRace": 0.285,
+       "Ball": 0.553,
+       "OuterRace@6": 0.528
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.394,
+      "shifted (load 3)": 0.719,
+      "shifted (loads 0-2)": 0.559
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.752,
+      "shifted (load 3)": 0.932,
+      "shifted (loads 0-2)": 0.873
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.593,
+       -0.204
+      ],
+      "shifted (load 3)": [
+       -0.439,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.639,
+       -0.162
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 79,
+      "shifted (load 3)": 43,
+      "shifted (loads 0-2)": 79
+     },
+     "missed_faults": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.408,
+      "shifted (load 3)": 0.364,
+      "shifted (loads 0-2)": 0.369
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.829,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.441,
+      "shifted (load 3)": 0.553,
+      "shifted (loads 0-2)": 0.447
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.115,
+      "shifted (load 3)": 0.108,
+      "shifted (loads 0-2)": -0.115
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.794,
+       "InnerRace": 0.194,
+       "Ball": 0.646,
+       "OuterRace@6": 0.406
+      },
+      "shifted (load 3)": {
+       "Normal": 0.809,
+       "InnerRace": 0.247,
+       "Ball": 0.655,
+       "OuterRace@6": 0.471
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.856,
+       "InnerRace": 0.115,
+       "Ball": 0.62,
+       "OuterRace@6": 0.35
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.433,
+      "shifted (load 3)": 0.626,
+      "shifted (loads 0-2)": 0.519
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.801,
+      "shifted (load 3)": 0.943,
+      "shifted (loads 0-2)": 0.851
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.526,
+       -0.172
+      ],
+      "shifted (load 3)": [
+       -0.644,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.605,
+       -0.168
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 76,
+      "shifted (load 3)": 52,
+      "shifted (loads 0-2)": 80
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.383,
+      "shifted (load 3)": 0.394,
+      "shifted (loads 0-2)": 0.376
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.95,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.606,
+      "shifted (load 3)": 0.768,
+      "shifted (loads 0-2)": 0.703
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": -0.115,
+      "shifted (load 3)": 0.233,
+      "shifted (loads 0-2)": -0.115
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 3,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.921,
+       "InnerRace": 0.138,
+       "Ball": 0.506,
+       "OuterRace@6": 0.585
+      },
+      "shifted (load 3)": {
+       "Normal": 0.938,
+       "InnerRace": 0.384,
+       "Ball": 0.612,
+       "OuterRace@6": 0.579
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.926,
+       "InnerRace": 0.106,
+       "Ball": 0.538,
+       "OuterRace@6": 0.582
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.557,
+      "shifted (load 3)": 0.826,
+      "shifted (loads 0-2)": 0.705
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.789,
+      "shifted (load 3)": 0.924,
+      "shifted (loads 0-2)": 0.872
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.581,
+       -0.098
+      ],
+      "shifted (load 3)": [
+       -0.563,
+       0.0
+      ],
+      "shifted (loads 0-2)": [
+       -0.616,
+       -0.026
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 78,
+      "shifted (load 3)": 47,
+      "shifted (loads 0-2)": 72
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.399,
+      "shifted (load 3)": 0.385,
+      "shifted (loads 0-2)": 0.389
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.956,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.174,
+      "shifted (load 3)": 0.476,
+      "shifted (loads 0-2)": 0.388
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.308,
+      "shifted (load 3)": 0.252,
+      "shifted (loads 0-2)": 0.309
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 1
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.926,
+       "InnerRace": 0.288,
+       "Ball": 0.688,
+       "OuterRace@6": 0.618
+      },
+      "shifted (load 3)": {
+       "Normal": 0.929,
+       "InnerRace": 0.224,
+       "Ball": 0.738,
+       "OuterRace@6": 0.635
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.921,
+       "InnerRace": 0.138,
+       "Ball": 0.609,
+       "OuterRace@6": 0.629
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.669,
+      "shifted (load 3)": 0.919,
+      "shifted (loads 0-2)": 0.793
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.631,
+      "shifted (load 3)": 0.692,
+      "shifted (loads 0-2)": 0.595
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.23,
+       0.328
+      ],
+      "shifted (load 3)": [
+       -0.184,
+       0.496
+      ],
+      "shifted (loads 0-2)": [
+       -0.176,
+       0.421
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 79,
+      "shifted (load 3)": 43,
+      "shifted (loads 0-2)": 78
+     },
+     "missed_faults": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.408,
+      "shifted (load 3)": 0.372,
+      "shifted (loads 0-2)": 0.36
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.803,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.297,
+      "shifted (load 3)": 0.4,
+      "shifted (loads 0-2)": 0.376
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.252,
+      "shifted (load 3)": 0.14,
+      "shifted (loads 0-2)": 0.309
+     },
+     "top3": {
+      "shifted (all loads)": 1,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.824,
+       "InnerRace": 0.159,
+       "Ball": 0.747,
+       "OuterRace@6": 0.456
+      },
+      "shifted (load 3)": {
+       "Normal": 0.785,
+       "InnerRace": 0.074,
+       "Ball": 0.711,
+       "OuterRace@6": 0.55
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.85,
+       "InnerRace": 0.009,
+       "Ball": 0.703,
+       "OuterRace@6": 0.526
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.738,
+      "shifted (load 3)": 0.898,
+      "shifted (loads 0-2)": 0.844
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.683,
+      "shifted (load 3)": 0.719,
+      "shifted (loads 0-2)": 0.593
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.276,
+       0.289
+      ],
+      "shifted (load 3)": [
+       -0.523,
+       0.498
+      ],
+      "shifted (loads 0-2)": [
+       -0.216,
+       0.423
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 76,
+      "shifted (load 3)": 51,
+      "shifted (loads 0-2)": 81
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 1,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted (all loads)": 0.393,
+      "shifted (load 3)": 0.394,
+      "shifted (loads 0-2)": 0.374
+     },
+     "n_windows": {
+      "in-domain": 150,
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     },
+     "n_recordings": {
+      "in-domain": 4,
+      "shifted (all loads)": 13,
+      "shifted (load 3)": 4,
+      "shifted (loads 0-2)": 10
+     },
+     "global_noise_reference": 0.806,
+     "global_shap_rho": {
+      "shifted (all loads)": 0.474,
+      "shifted (load 3)": 0.529,
+      "shifted (loads 0-2)": 0.538
+     },
+     "global_perm_rho": {
+      "shifted (all loads)": 0.308,
+      "shifted (load 3)": 0.252,
+      "shifted (loads 0-2)": 0.364
+     },
+     "top3": {
+      "shifted (all loads)": 2,
+      "shifted (load 3)": 2,
+      "shifted (loads 0-2)": 2
+     },
+     "classwise_rho": {
+      "shifted (all loads)": {
+       "Normal": 0.929,
+       "InnerRace": 0.356,
+       "Ball": 0.632,
+       "OuterRace@6": 0.7
+      },
+      "shifted (load 3)": {
+       "Normal": 0.885,
+       "InnerRace": 0.379,
+       "Ball": 0.638,
+       "OuterRace@6": 0.676
+      },
+      "shifted (loads 0-2)": {
+       "Normal": 0.918,
+       "InnerRace": 0.224,
+       "Ball": 0.632,
+       "OuterRace@6": 0.562
+      }
+     },
+     "auroc_shap": {
+      "shifted (all loads)": 0.686,
+      "shifted (load 3)": 0.922,
+      "shifted (loads 0-2)": 0.825
+     },
+     "auroc_conf": {
+      "shifted (all loads)": 0.566,
+      "shifted (load 3)": 0.738,
+      "shifted (loads 0-2)": 0.616
+     },
+     "auroc_diff_ci": {
+      "shifted (all loads)": [
+       -0.309,
+       0.374
+      ],
+      "shifted (load 3)": [
+       -0.362,
+       0.5
+      ],
+      "shifted (loads 0-2)": [
+       -0.323,
+       0.403
+      ]
+     },
+     "wrong": {
+      "shifted (all loads)": 75,
+      "shifted (load 3)": 47,
+      "shifted (loads 0-2)": 73
+     },
+     "missed_faults": {
+      "shifted (all loads)": 0,
+      "shifted (load 3)": 0,
+      "shifted (loads 0-2)": 0
+     },
+     "windows_scored": {
+      "shifted (all loads)": 150,
+      "shifted (load 3)": 150,
+      "shifted (loads 0-2)": 150
+     }
+    }
+   ]
+  }
+ },
+ "summary": {
+  "7->14": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.226,
+      "sd": 0.008,
+      "min": 0.216,
+      "max": 0.236
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.327,
+      "sd": 0.028,
+      "min": 0.296,
+      "max": 0.363
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.23,
+      "sd": 0.014,
+      "min": 0.213,
+      "max": 0.247
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.9,
+     "sd": 0.034,
+     "min": 0.862,
+     "max": 0.944
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.414,
+      "sd": 0.068,
+      "min": 0.326,
+      "max": 0.491
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.463,
+      "sd": 0.111,
+      "min": 0.309,
+      "max": 0.568
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.413,
+      "sd": 0.056,
+      "min": 0.338,
+      "max": 0.474
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.271,
+      "sd": 0.07,
+      "min": -0.364,
+      "max": -0.196
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.271,
+      "sd": 0.027,
+      "min": -0.309,
+      "max": -0.252
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.365,
+      "sd": 0.001,
+      "min": -0.367,
+      "max": -0.364
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.97,
+      "sd": 0.012,
+      "min": 0.956,
+      "max": 0.986
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.98,
+      "sd": 0.008,
+      "min": 0.97,
+      "max": 0.99
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.979,
+      "sd": 0.013,
+      "min": 0.961,
+      "max": 0.99
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.928,
+      "sd": 0.013,
+      "min": 0.911,
+      "max": 0.944
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.951,
+      "sd": 0.002,
+      "min": 0.948,
+      "max": 0.953
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.969,
+      "sd": 0.018,
+      "min": 0.945,
+      "max": 0.99
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 102.333,
+      "sd": 3.3,
+      "min": 98.0,
+      "max": 106.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 61.333,
+      "sd": 6.236,
+      "min": 53.0,
+      "max": 68.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 99.0,
+      "sd": 0.816,
+      "min": 98.0,
+      "max": 100.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 79.333,
+      "sd": 7.587,
+      "min": 69.0,
+      "max": 87.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 49.0,
+      "sd": 2.16,
+      "min": 46.0,
+      "max": 51.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 73.667,
+      "sd": 2.867,
+      "min": 70.0,
+      "max": 77.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.504,
+       "sd": 0.162,
+       "min": 0.379,
+       "max": 0.732
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.7,
+       "sd": 0.104,
+       "min": 0.568,
+       "max": 0.821
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.924,
+       "sd": 0.007,
+       "min": 0.915,
+       "max": 0.932
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.873,
+       "sd": 0.021,
+       "min": 0.846,
+       "max": 0.897
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.542,
+       "sd": 0.215,
+       "min": 0.312,
+       "max": 0.829
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.643,
+       "sd": 0.087,
+       "min": 0.556,
+       "max": 0.762
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.904,
+       "sd": 0.01,
+       "min": 0.897,
+       "max": 0.918
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.845,
+       "sd": 0.065,
+       "min": 0.784,
+       "max": 0.935
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.554,
+       "sd": 0.124,
+       "min": 0.426,
+       "max": 0.721
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.619,
+       "sd": 0.088,
+       "min": 0.506,
+       "max": 0.721
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.914,
+       "sd": 0.013,
+       "min": 0.9,
+       "max": 0.932
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.854,
+       "sd": 0.055,
+       "min": 0.79,
+       "max": 0.924
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 1,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.565,
+      "sd": 0.032,
+      "min": 0.521,
+      "max": 0.594
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.651,
+      "sd": 0.055,
+      "min": 0.58,
+      "max": 0.713
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.546,
+      "sd": 0.027,
+      "min": 0.514,
+      "max": 0.58
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.924,
+     "sd": 0.029,
+     "min": 0.891,
+     "max": 0.962
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.177,
+      "sd": 0.05,
+      "min": 0.135,
+      "max": 0.247
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.354,
+      "sd": 0.093,
+      "min": 0.247,
+      "max": 0.474
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.185,
+      "sd": 0.059,
+      "min": 0.106,
+      "max": 0.247
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.345,
+      "sd": 0.026,
+      "min": -0.364,
+      "max": -0.308
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.42,
+      "sd": 0.0,
+      "min": -0.421,
+      "max": -0.42
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.345,
+      "sd": 0.026,
+      "min": -0.364,
+      "max": -0.308
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.536,
+      "sd": 0.036,
+      "min": 0.487,
+      "max": 0.574
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.684,
+      "sd": 0.036,
+      "min": 0.653,
+      "max": 0.734
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.599,
+      "sd": 0.036,
+      "min": 0.561,
+      "max": 0.648
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.61,
+      "sd": 0.012,
+      "min": 0.593,
+      "max": 0.622
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.599,
+      "sd": 0.016,
+      "min": 0.58,
+      "max": 0.618
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.601,
+      "sd": 0.033,
+      "min": 0.556,
+      "max": 0.635
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 63.667,
+      "sd": 4.643,
+      "min": 59.0,
+      "max": 70.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 32.0,
+      "sd": 7.789,
+      "min": 23.0,
+      "max": 42.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 64.667,
+      "sd": 4.028,
+      "min": 59.0,
+      "max": 68.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.333,
+      "sd": 0.471,
+      "min": 0.0,
+      "max": 1.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.816,
+      "min": 0.0,
+      "max": 2.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.483,
+       "sd": 0.016,
+       "min": 0.465,
+       "max": 0.503
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.591,
+       "sd": 0.06,
+       "min": 0.526,
+       "max": 0.671
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.933,
+       "sd": 0.015,
+       "min": 0.912,
+       "max": 0.947
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.551,
+       "sd": 0.119,
+       "min": 0.388,
+       "max": 0.668
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.452,
+       "sd": 0.12,
+       "min": 0.306,
+       "max": 0.6
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.565,
+       "sd": 0.045,
+       "min": 0.521,
+       "max": 0.626
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.914,
+       "sd": 0.022,
+       "min": 0.894,
+       "max": 0.944
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.501,
+       "sd": 0.127,
+       "min": 0.359,
+       "max": 0.668
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.515,
+       "sd": 0.028,
+       "min": 0.482,
+       "max": 0.55
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.577,
+       "sd": 0.058,
+       "min": 0.518,
+       "max": 0.656
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.948,
+       "sd": 0.016,
+       "min": 0.926,
+       "max": 0.965
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.722,
+       "sd": 0.117,
+       "min": 0.562,
+       "max": 0.838
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 1,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 12
+    }
+   }
+  },
+  "7->21": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.657,
+      "sd": 0.011,
+      "min": 0.644,
+      "max": 0.67
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.775,
+      "sd": 0.017,
+      "min": 0.757,
+      "max": 0.798
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.619,
+      "sd": 0.004,
+      "min": 0.615,
+      "max": 0.625
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.92,
+     "sd": 0.073,
+     "min": 0.821,
+     "max": 0.994
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.561,
+      "sd": 0.184,
+      "min": 0.306,
+      "max": 0.735
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.637,
+      "sd": 0.08,
+      "min": 0.529,
+      "max": 0.718
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.472,
+      "sd": 0.124,
+      "min": 0.312,
+      "max": 0.615
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.383,
+      "sd": 0.053,
+      "min": -0.42,
+      "max": -0.308
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.346,
+      "sd": 0.026,
+      "min": -0.365,
+      "max": -0.309
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.402,
+      "sd": 0.027,
+      "min": -0.421,
+      "max": -0.364
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.905,
+      "sd": 0.04,
+      "min": 0.849,
+      "max": 0.942
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.96,
+      "sd": 0.038,
+      "min": 0.908,
+      "max": 0.999
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.911,
+      "sd": 0.036,
+      "min": 0.873,
+      "max": 0.96
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.838,
+      "sd": 0.007,
+      "min": 0.831,
+      "max": 0.848
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.858,
+      "sd": 0.016,
+      "min": 0.841,
+      "max": 0.879
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.856,
+      "sd": 0.025,
+      "min": 0.82,
+      "max": 0.876
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 43.667,
+      "sd": 2.625,
+      "min": 40.0,
+      "max": 46.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 17.0,
+      "sd": 1.414,
+      "min": 16.0,
+      "max": 19.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 50.333,
+      "sd": 3.3,
+      "min": 48.0,
+      "max": 55.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 39.0,
+      "sd": 2.16,
+      "min": 36.0,
+      "max": 41.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 17.0,
+      "sd": 1.414,
+      "min": 16.0,
+      "max": 19.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 44.667,
+      "sd": 3.859,
+      "min": 41.0,
+      "max": 50.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.72,
+       "sd": 0.094,
+       "min": 0.652,
+       "max": 0.853
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.035,
+       "sd": 0.136,
+       "min": -0.126,
+       "max": 0.206
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.913,
+       "sd": 0.022,
+       "min": 0.882,
+       "max": 0.932
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.699,
+       "sd": 0.087,
+       "min": 0.621,
+       "max": 0.82
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.778,
+       "sd": 0.11,
+       "min": 0.69,
+       "max": 0.933
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.034,
+       "sd": 0.179,
+       "min": -0.118,
+       "max": 0.286
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.899,
+       "sd": 0.015,
+       "min": 0.879,
+       "max": 0.915
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.668,
+       "sd": 0.093,
+       "min": 0.588,
+       "max": 0.799
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.647,
+       "sd": 0.017,
+       "min": 0.624,
+       "max": 0.664
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.021,
+       "sd": 0.086,
+       "min": -0.079,
+       "max": 0.13
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.916,
+       "sd": 0.018,
+       "min": 0.903,
+       "max": 0.941
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.657,
+       "sd": 0.086,
+       "min": 0.571,
+       "max": 0.774
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 0,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 10,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.95,
+      "sd": 0.008,
+      "min": 0.944,
+      "max": 0.962
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.942,
+      "sd": 0.011,
+      "min": 0.934,
+      "max": 0.958
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.944,
+     "sd": 0.035,
+     "min": 0.903,
+     "max": 0.988
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.338,
+      "sd": 0.146,
+      "min": 0.132,
+      "max": 0.456
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.482,
+      "sd": 0.021,
+      "min": 0.453,
+      "max": 0.5
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.312,
+      "sd": 0.113,
+      "min": 0.215,
+      "max": 0.471
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.383,
+      "sd": 0.053,
+      "min": -0.421,
+      "max": -0.308
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.313,
+      "sd": 0.0,
+      "min": -0.313,
+      "max": -0.313
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.365,
+      "sd": 0.08,
+      "min": -0.421,
+      "max": -0.252
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.562,
+      "sd": 0.047,
+      "min": 0.503,
+      "max": 0.617
+     },
+     "shifted (load 3)": null,
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.574,
+      "sd": 0.014,
+      "min": 0.554,
+      "max": 0.586
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.666,
+      "sd": 0.075,
+      "min": 0.561,
+      "max": 0.723
+     },
+     "shifted (load 3)": null,
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.758,
+      "sd": 0.078,
+      "min": 0.69,
+      "max": 0.867
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 7.333,
+      "sd": 0.943,
+      "min": 6.0,
+      "max": 8.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 8.0,
+      "sd": 1.414,
+      "min": 6.0,
+      "max": 9.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.849,
+       "sd": 0.072,
+       "min": 0.747,
+       "max": 0.906
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.539,
+       "sd": 0.025,
+       "min": 0.521,
+       "max": 0.574
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.936,
+       "sd": 0.004,
+       "min": 0.932,
+       "max": 0.941
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.426,
+       "sd": 0.09,
+       "min": 0.35,
+       "max": 0.553
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.857,
+       "sd": 0.067,
+       "min": 0.781,
+       "max": 0.945
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.123,
+       "sd": 0.041,
+       "min": 0.074,
+       "max": 0.174
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.876,
+       "sd": 0.019,
+       "min": 0.85,
+       "max": 0.894
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.504,
+       "sd": 0.033,
+       "min": 0.459,
+       "max": 0.535
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.866,
+       "sd": 0.004,
+       "min": 0.862,
+       "max": 0.871
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.538,
+       "sd": 0.095,
+       "min": 0.438,
+       "max": 0.665
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.928,
+       "sd": 0.028,
+       "min": 0.894,
+       "max": 0.962
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.445,
+       "sd": 0.061,
+       "min": 0.379,
+       "max": 0.526
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 0,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 8,
+     "classwise_values_total": 12
+    }
+   }
+  },
+  "14->7": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.768,
+      "sd": 0.03,
+      "min": 0.726,
+      "max": 0.797
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.366,
+      "sd": 0.014,
+      "min": 0.348,
+      "max": 0.382
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.365,
+      "sd": 0.016,
+      "min": 0.346,
+      "max": 0.386
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.374,
+      "sd": 0.002,
+      "min": 0.371,
+      "max": 0.376
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.928,
+     "sd": 0.037,
+     "min": 0.894,
+     "max": 0.979
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.482,
+      "sd": 0.063,
+      "min": 0.4,
+      "max": 0.553
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.614,
+      "sd": 0.094,
+      "min": 0.544,
+      "max": 0.747
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.509,
+      "sd": 0.097,
+      "min": 0.418,
+      "max": 0.644
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.559,
+      "sd": 0.031,
+      "min": -0.59,
+      "max": -0.516
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.559,
+      "sd": 0.016,
+      "min": -0.571,
+      "max": -0.537
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.566,
+      "sd": 0.022,
+      "min": -0.59,
+      "max": -0.537
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.928,
+      "sd": 0.023,
+      "min": 0.904,
+      "max": 0.959
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.982,
+      "sd": 0.006,
+      "min": 0.976,
+      "max": 0.991
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.896,
+      "sd": 0.011,
+      "min": 0.885,
+      "max": 0.911
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 73.333,
+      "sd": 6.799,
+      "min": 64.0,
+      "max": 80.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 46.0,
+      "sd": 3.742,
+      "min": 42.0,
+      "max": 51.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 68.667,
+      "sd": 1.7,
+      "min": 67.0,
+      "max": 71.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.679,
+       "sd": 0.026,
+       "min": 0.652,
+       "max": 0.715
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.412,
+       "sd": 0.028,
+       "min": 0.379,
+       "max": 0.447
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.939,
+       "sd": 0.032,
+       "min": 0.9,
+       "max": 0.979
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.283,
+       "sd": 0.122,
+       "min": -0.385,
+       "max": -0.112
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.738,
+       "sd": 0.006,
+       "min": 0.732,
+       "max": 0.747
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.426,
+       "sd": 0.112,
+       "min": 0.306,
+       "max": 0.576
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.933,
+       "sd": 0.037,
+       "min": 0.885,
+       "max": 0.976
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.238,
+       "sd": 0.117,
+       "min": -0.338,
+       "max": -0.074
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.679,
+       "sd": 0.016,
+       "min": 0.662,
+       "max": 0.701
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.352,
+       "sd": 0.15,
+       "min": 0.156,
+       "max": 0.521
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.929,
+       "sd": 0.038,
+       "min": 0.888,
+       "max": 0.979
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.298,
+       "sd": 0.132,
+       "min": -0.394,
+       "max": -0.112
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 1,
+     "seeds_shap_flag_better": 2,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.982,
+      "sd": 0.025,
+      "min": 0.946,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.366,
+      "sd": 0.014,
+      "min": 0.348,
+      "max": 0.382
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.365,
+      "sd": 0.016,
+      "min": 0.346,
+      "max": 0.386
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.374,
+      "sd": 0.002,
+      "min": 0.371,
+      "max": 0.376
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.936,
+     "sd": 0.013,
+     "min": 0.918,
+     "max": 0.95
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.44,
+      "sd": 0.005,
+      "min": 0.435,
+      "max": 0.447
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.527,
+      "sd": 0.064,
+      "min": 0.444,
+      "max": 0.6
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.445,
+      "sd": 0.062,
+      "min": 0.362,
+      "max": 0.512
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.492,
+      "sd": 0.116,
+      "min": -0.575,
+      "max": -0.328
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.492,
+      "sd": 0.116,
+      "min": -0.575,
+      "max": -0.328
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.541,
+      "sd": 0.083,
+      "min": -0.621,
+      "max": -0.426
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.539,
+      "sd": 0.016,
+      "min": 0.519,
+      "max": 0.559
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.608,
+      "sd": 0.007,
+      "min": 0.6,
+      "max": 0.618
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.522,
+      "sd": 0.011,
+      "min": 0.514,
+      "max": 0.537
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 73.333,
+      "sd": 6.799,
+      "min": 64.0,
+      "max": 80.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 46.0,
+      "sd": 3.742,
+      "min": 42.0,
+      "max": 51.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 68.667,
+      "sd": 1.7,
+      "min": 67.0,
+      "max": 71.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.633,
+       "sd": 0.064,
+       "min": 0.55,
+       "max": 0.706
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.505,
+       "sd": 0.042,
+       "min": 0.45,
+       "max": 0.553
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.944,
+       "sd": 0.015,
+       "min": 0.932,
+       "max": 0.965
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.198,
+       "sd": 0.18,
+       "min": -0.421,
+       "max": 0.021
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.698,
+       "sd": 0.041,
+       "min": 0.65,
+       "max": 0.75
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.524,
+       "sd": 0.069,
+       "min": 0.474,
+       "max": 0.621
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.952,
+       "sd": 0.004,
+       "min": 0.947,
+       "max": 0.956
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.198,
+       "sd": 0.161,
+       "min": -0.421,
+       "max": -0.047
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.614,
+       "sd": 0.059,
+       "min": 0.565,
+       "max": 0.697
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.562,
+       "sd": 0.057,
+       "min": 0.485,
+       "max": 0.621
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.94,
+       "sd": 0.005,
+       "min": 0.935,
+       "max": 0.947
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.182,
+       "sd": 0.167,
+       "min": -0.353,
+       "max": 0.044
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 0,
+     "seeds_shap_flag_better": 3,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 12
+    }
+   }
+  },
+  "14->21": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.766,
+      "sd": 0.046,
+      "min": 0.719,
+      "max": 0.829
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.342,
+      "sd": 0.003,
+      "min": 0.338,
+      "max": 0.344
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.389,
+      "sd": 0.006,
+      "min": 0.382,
+      "max": 0.397
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.348,
+      "sd": 0.005,
+      "min": 0.344,
+      "max": 0.356
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.924,
+     "sd": 0.032,
+     "min": 0.882,
+     "max": 0.959
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.183,
+      "sd": 0.126,
+      "min": 0.088,
+      "max": 0.362
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.726,
+      "sd": 0.089,
+      "min": 0.606,
+      "max": 0.818
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.357,
+      "sd": 0.21,
+      "min": 0.124,
+      "max": 0.632
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.45,
+      "sd": 0.074,
+      "min": -0.517,
+      "max": -0.346
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.309,
+      "sd": 0.109,
+      "min": -0.432,
+      "max": -0.167
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.411,
+      "sd": 0.093,
+      "min": -0.538,
+      "max": -0.318
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.965,
+      "sd": 0.006,
+      "min": 0.957,
+      "max": 0.97
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.94,
+      "sd": 0.012,
+      "min": 0.925,
+      "max": 0.955
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.905,
+      "sd": 0.012,
+      "min": 0.892,
+      "max": 0.921
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.988,
+      "sd": 0.008,
+      "min": 0.982,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.91,
+      "sd": 0.007,
+      "min": 0.905,
+      "max": 0.92
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 88.0,
+      "sd": 0.816,
+      "min": 87.0,
+      "max": 89.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 40.0,
+      "sd": 0.816,
+      "min": 39.0,
+      "max": 41.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 76.0,
+      "sd": 3.266,
+      "min": 72.0,
+      "max": 80.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.87,
+       "sd": 0.054,
+       "min": 0.794,
+       "max": 0.912
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.404,
+       "sd": 0.099,
+       "min": 0.265,
+       "max": 0.488
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.927,
+       "sd": 0.029,
+       "min": 0.888,
+       "max": 0.959
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.208,
+       "sd": 0.154,
+       "min": -0.359,
+       "max": 0.003
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.857,
+       "sd": 0.101,
+       "min": 0.721,
+       "max": 0.962
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.37,
+       "sd": 0.075,
+       "min": 0.276,
+       "max": 0.459
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.929,
+       "sd": 0.029,
+       "min": 0.891,
+       "max": 0.962
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.198,
+       "sd": 0.106,
+       "min": -0.347,
+       "max": -0.106
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.847,
+       "sd": 0.06,
+       "min": 0.765,
+       "max": 0.906
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.428,
+       "sd": 0.078,
+       "min": 0.318,
+       "max": 0.491
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.93,
+       "sd": 0.041,
+       "min": 0.876,
+       "max": 0.974
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.23,
+       "sd": 0.232,
+       "min": -0.447,
+       "max": 0.091
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 8,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.964,
+      "sd": 0.009,
+      "min": 0.953,
+      "max": 0.974
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.364,
+      "sd": 0.018,
+      "min": 0.34,
+      "max": 0.384
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.407,
+      "sd": 0.017,
+      "min": 0.384,
+      "max": 0.424
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.352,
+      "sd": 0.005,
+      "min": 0.346,
+      "max": 0.359
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.946,
+     "sd": 0.013,
+     "min": 0.929,
+     "max": 0.962
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.082,
+      "sd": 0.102,
+      "min": -0.224,
+      "max": 0.009
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.438,
+      "sd": 0.067,
+      "min": 0.365,
+      "max": 0.526
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.183,
+      "sd": 0.14,
+      "min": -0.015,
+      "max": 0.282
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.387,
+      "sd": 0.287,
+      "min": -0.623,
+      "max": 0.016
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.163,
+      "sd": 0.022,
+      "min": 0.142,
+      "max": 0.194
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.16,
+      "sd": 0.129,
+      "min": 0.003,
+      "max": 0.32
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.935,
+      "sd": 0.009,
+      "min": 0.925,
+      "max": 0.947
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 0.999,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.913,
+      "sd": 0.016,
+      "min": 0.901,
+      "max": 0.936
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.857,
+      "sd": 0.027,
+      "min": 0.834,
+      "max": 0.895
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.982,
+      "sd": 0.014,
+      "min": 0.966,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.862,
+      "sd": 0.034,
+      "min": 0.814,
+      "max": 0.887
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 86.0,
+      "sd": 2.449,
+      "min": 83.0,
+      "max": 89.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 39.333,
+      "sd": 1.247,
+      "min": 38.0,
+      "max": 41.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 76.0,
+      "sd": 2.449,
+      "min": 73.0,
+      "max": 79.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.793,
+       "sd": 0.057,
+       "min": 0.721,
+       "max": 0.859
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.144,
+       "sd": 0.09,
+       "min": 0.018,
+       "max": 0.215
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.96,
+       "sd": 0.013,
+       "min": 0.944,
+       "max": 0.976
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.178,
+       "sd": 0.203,
+       "min": -0.4,
+       "max": 0.091
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.836,
+       "sd": 0.081,
+       "min": 0.747,
+       "max": 0.944
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.073,
+       "sd": 0.116,
+       "min": -0.091,
+       "max": 0.168
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.957,
+       "sd": 0.005,
+       "min": 0.95,
+       "max": 0.962
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.322,
+       "sd": 0.123,
+       "min": -0.468,
+       "max": -0.168
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.741,
+       "sd": 0.086,
+       "min": 0.629,
+       "max": 0.838
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.079,
+       "sd": 0.04,
+       "min": 0.044,
+       "max": 0.135
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.942,
+       "sd": 0.019,
+       "min": 0.921,
+       "max": 0.968
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": -0.244,
+       "sd": 0.231,
+       "min": -0.421,
+       "max": 0.082
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 1,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 12
+    }
+   }
+  },
+  "21->7": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.413,
+      "sd": 0.016,
+      "min": 0.393,
+      "max": 0.433
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.374,
+      "sd": 0.011,
+      "min": 0.363,
+      "max": 0.388
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.43,
+      "sd": 0.015,
+      "min": 0.419,
+      "max": 0.451
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.909,
+     "sd": 0.068,
+     "min": 0.838,
+     "max": 1.0
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.767,
+      "sd": 0.041,
+      "min": 0.709,
+      "max": 0.803
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.807,
+      "sd": 0.053,
+      "min": 0.741,
+      "max": 0.871
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.808,
+      "sd": 0.045,
+      "min": 0.744,
+      "max": 0.847
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": -0.185,
+      "sd": 0.173,
+      "min": -0.42,
+      "max": -0.009
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": -0.285,
+      "sd": 0.117,
+      "min": -0.428,
+      "max": -0.142
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.175,
+      "sd": 0.174,
+      "min": -0.42,
+      "max": -0.035
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.785,
+      "sd": 0.095,
+      "min": 0.662,
+      "max": 0.892
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.9,
+      "sd": 0.032,
+      "min": 0.858,
+      "max": 0.937
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.841,
+      "sd": 0.082,
+      "min": 0.728,
+      "max": 0.922
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.964,
+      "sd": 0.013,
+      "min": 0.946,
+      "max": 0.976
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.967,
+      "sd": 0.019,
+      "min": 0.949,
+      "max": 0.994
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 75.667,
+      "sd": 3.859,
+      "min": 72.0,
+      "max": 81.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 48.667,
+      "sd": 4.714,
+      "min": 42.0,
+      "max": 52.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 63.333,
+      "sd": 4.714,
+      "min": 60.0,
+      "max": 70.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.401,
+       "sd": 0.053,
+       "min": 0.33,
+       "max": 0.457
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.513,
+       "sd": 0.071,
+       "min": 0.441,
+       "max": 0.609
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.903,
+       "sd": 0.077,
+       "min": 0.797,
+       "max": 0.976
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.709,
+       "sd": 0.071,
+       "min": 0.609,
+       "max": 0.765
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.423,
+       "sd": 0.048,
+       "min": 0.357,
+       "max": 0.466
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.394,
+       "sd": 0.121,
+       "min": 0.224,
+       "max": 0.493
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.905,
+       "sd": 0.071,
+       "min": 0.806,
+       "max": 0.965
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.571,
+       "sd": 0.13,
+       "min": 0.406,
+       "max": 0.723
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.416,
+       "sd": 0.045,
+       "min": 0.357,
+       "max": 0.466
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.494,
+       "sd": 0.123,
+       "min": 0.364,
+       "max": 0.659
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.914,
+       "sd": 0.03,
+       "min": 0.876,
+       "max": 0.949
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.726,
+       "sd": 0.068,
+       "min": 0.632,
+       "max": 0.788
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 1,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 10,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.392,
+      "sd": 0.004,
+      "min": 0.388,
+      "max": 0.397
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.386,
+      "sd": 0.007,
+      "min": 0.378,
+      "max": 0.394
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.395,
+      "sd": 0.016,
+      "min": 0.379,
+      "max": 0.416
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.865,
+     "sd": 0.047,
+     "min": 0.8,
+     "max": 0.912
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.59,
+      "sd": 0.016,
+      "min": 0.576,
+      "max": 0.612
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.74,
+      "sd": 0.073,
+      "min": 0.647,
+      "max": 0.824
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.635,
+      "sd": 0.023,
+      "min": 0.606,
+      "max": 0.662
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 2,
+      "mean": -0.075,
+      "sd": 0.103,
+      "min": -0.179,
+      "max": 0.028
+     },
+     "shifted (load 3)": {
+      "n": 2,
+      "mean": -0.048,
+      "sd": 0.132,
+      "min": -0.18,
+      "max": 0.084
+     },
+     "shifted (loads 0-2)": {
+      "n": 2,
+      "mean": -0.054,
+      "sd": 0.082,
+      "min": -0.136,
+      "max": 0.028
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.698,
+      "sd": 0.137,
+      "min": 0.576,
+      "max": 0.89
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.847,
+      "sd": 0.021,
+      "min": 0.818,
+      "max": 0.869
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.739,
+      "sd": 0.134,
+      "min": 0.618,
+      "max": 0.926
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.708,
+      "sd": 0.033,
+      "min": 0.667,
+      "max": 0.747
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.692,
+      "sd": 0.037,
+      "min": 0.643,
+      "max": 0.731
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.685,
+      "sd": 0.02,
+      "min": 0.669,
+      "max": 0.713
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 79.0,
+      "sd": 3.266,
+      "min": 75.0,
+      "max": 83.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 48.667,
+      "sd": 4.714,
+      "min": 42.0,
+      "max": 52.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 67.0,
+      "sd": 5.888,
+      "min": 61.0,
+      "max": 75.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.411,
+       "sd": 0.037,
+       "min": 0.362,
+       "max": 0.45
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.553,
+       "sd": 0.077,
+       "min": 0.476,
+       "max": 0.659
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.883,
+       "sd": 0.047,
+       "min": 0.818,
+       "max": 0.926
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.589,
+       "sd": 0.1,
+       "min": 0.503,
+       "max": 0.729
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.425,
+       "sd": 0.008,
+       "min": 0.416,
+       "max": 0.436
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.588,
+       "sd": 0.123,
+       "min": 0.418,
+       "max": 0.703
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.862,
+       "sd": 0.063,
+       "min": 0.774,
+       "max": 0.918
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.588,
+       "sd": 0.084,
+       "min": 0.515,
+       "max": 0.706
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.376,
+       "sd": 0.018,
+       "min": 0.359,
+       "max": 0.4
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.485,
+       "sd": 0.128,
+       "min": 0.347,
+       "max": 0.656
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.89,
+       "sd": 0.043,
+       "min": 0.829,
+       "max": 0.926
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.581,
+       "sd": 0.129,
+       "min": 0.403,
+       "max": 0.703
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 10,
+     "classwise_values_total": 12
+    }
+   }
+  },
+  "21->14": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.396,
+      "sd": 0.01,
+      "min": 0.383,
+      "max": 0.408
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.381,
+      "sd": 0.013,
+      "min": 0.364,
+      "max": 0.394
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.376,
+      "sd": 0.006,
+      "min": 0.369,
+      "max": 0.383
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.92,
+     "sd": 0.066,
+     "min": 0.829,
+     "max": 0.982
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.454,
+      "sd": 0.119,
+      "min": 0.315,
+      "max": 0.606
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.645,
+      "sd": 0.09,
+      "min": 0.553,
+      "max": 0.768
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.582,
+      "sd": 0.105,
+      "min": 0.447,
+      "max": 0.703
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.033,
+      "sd": 0.209,
+      "min": -0.115,
+      "max": 0.328
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.184,
+      "sd": 0.055,
+      "min": 0.108,
+      "max": 0.233
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": -0.045,
+      "sd": 0.099,
+      "min": -0.115,
+      "max": 0.096
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.461,
+      "sd": 0.069,
+      "min": 0.394,
+      "max": 0.557
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.724,
+      "sd": 0.082,
+      "min": 0.626,
+      "max": 0.826
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.594,
+      "sd": 0.08,
+      "min": 0.519,
+      "max": 0.705
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.781,
+      "sd": 0.021,
+      "min": 0.752,
+      "max": 0.801
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.933,
+      "sd": 0.008,
+      "min": 0.924,
+      "max": 0.943
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.865,
+      "sd": 0.01,
+      "min": 0.851,
+      "max": 0.873
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 77.667,
+      "sd": 1.247,
+      "min": 76.0,
+      "max": 79.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 47.333,
+      "sd": 3.682,
+      "min": 43.0,
+      "max": 52.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 77.0,
+      "sd": 3.559,
+      "min": 72.0,
+      "max": 80.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.333,
+      "sd": 0.471,
+      "min": 0.0,
+      "max": 1.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.667,
+      "sd": 0.471,
+      "min": 0.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.58,
+       "sd": 0.057,
+       "min": 0.506,
+       "max": 0.646
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.234,
+       "sd": 0.099,
+       "min": 0.138,
+       "max": 0.371
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.892,
+       "sd": 0.072,
+       "min": 0.794,
+       "max": 0.962
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.517,
+       "sd": 0.079,
+       "min": 0.406,
+       "max": 0.585
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.645,
+       "sd": 0.024,
+       "min": 0.612,
+       "max": 0.668
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.393,
+       "sd": 0.123,
+       "min": 0.247,
+       "max": 0.547
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.904,
+       "sd": 0.068,
+       "min": 0.809,
+       "max": 0.965
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.537,
+       "sd": 0.047,
+       "min": 0.471,
+       "max": 0.579
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.57,
+       "sd": 0.036,
+       "min": 0.538,
+       "max": 0.62
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.169,
+       "sd": 0.082,
+       "min": 0.106,
+       "max": 0.285
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.908,
+       "sd": 0.038,
+       "min": 0.856,
+       "max": 0.943
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.487,
+       "sd": 0.099,
+       "min": 0.35,
+       "max": 0.582
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 1,
+     "seeds_shap_flag_worse": 3,
+     "seeds_not_distinguishable": 0,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 10,
+     "classwise_values_total": 12
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.4,
+      "sd": 0.006,
+      "min": 0.393,
+      "max": 0.408
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.384,
+      "sd": 0.009,
+      "min": 0.372,
+      "max": 0.394
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.374,
+      "sd": 0.012,
+      "min": 0.36,
+      "max": 0.389
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.855,
+     "sd": 0.071,
+     "min": 0.803,
+     "max": 0.956
+    },
+    "global_shap_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.315,
+      "sd": 0.123,
+      "min": 0.174,
+      "max": 0.474
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.468,
+      "sd": 0.053,
+      "min": 0.4,
+      "max": 0.529
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.434,
+      "sd": 0.074,
+      "min": 0.376,
+      "max": 0.538
+     }
+    },
+    "global_perm_rho": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.289,
+      "sd": 0.026,
+      "min": 0.252,
+      "max": 0.308
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.215,
+      "sd": 0.053,
+      "min": 0.14,
+      "max": 0.252
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.327,
+      "sd": 0.026,
+      "min": 0.309,
+      "max": 0.364
+     }
+    },
+    "auroc_shap": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.698,
+      "sd": 0.029,
+      "min": 0.669,
+      "max": 0.738
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.913,
+      "sd": 0.011,
+      "min": 0.898,
+      "max": 0.922
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.821,
+      "sd": 0.021,
+      "min": 0.793,
+      "max": 0.844
+     }
+    },
+    "auroc_conf": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.627,
+      "sd": 0.048,
+      "min": 0.566,
+      "max": 0.683
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.716,
+      "sd": 0.019,
+      "min": 0.692,
+      "max": 0.738
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.601,
+      "sd": 0.01,
+      "min": 0.593,
+      "max": 0.616
+     }
+    },
+    "wrong": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 76.667,
+      "sd": 1.7,
+      "min": 75.0,
+      "max": 79.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 47.0,
+      "sd": 3.266,
+      "min": 43.0,
+      "max": 51.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 77.333,
+      "sd": 3.3,
+      "min": 73.0,
+      "max": 81.0
+     }
+    },
+    "missed_faults": {
+     "shifted (all loads)": {
+      "n": 3,
+      "mean": 0.333,
+      "sd": 0.471,
+      "min": 0.0,
+      "max": 1.0
+     },
+     "shifted (load 3)": {
+      "n": 3,
+      "mean": 0.667,
+      "sd": 0.471,
+      "min": 0.0,
+      "max": 1.0
+     },
+     "shifted (loads 0-2)": {
+      "n": 3,
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+     }
+    },
+    "classwise_rho": {
+     "shifted (all loads)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.689,
+       "sd": 0.047,
+       "min": 0.632,
+       "max": 0.747
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.268,
+       "sd": 0.082,
+       "min": 0.159,
+       "max": 0.356
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.893,
+       "sd": 0.049,
+       "min": 0.824,
+       "max": 0.929
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.591,
+       "sd": 0.101,
+       "min": 0.456,
+       "max": 0.7
+      }
+     },
+     "shifted (load 3)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.696,
+       "sd": 0.042,
+       "min": 0.638,
+       "max": 0.738
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.226,
+       "sd": 0.125,
+       "min": 0.074,
+       "max": 0.379
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.866,
+       "sd": 0.06,
+       "min": 0.785,
+       "max": 0.929
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.62,
+       "sd": 0.052,
+       "min": 0.55,
+       "max": 0.676
+      }
+     },
+     "shifted (loads 0-2)": {
+      "Ball": {
+       "n": 3,
+       "mean": 0.648,
+       "sd": 0.04,
+       "min": 0.609,
+       "max": 0.703
+      },
+      "InnerRace": {
+       "n": 3,
+       "mean": 0.124,
+       "sd": 0.088,
+       "min": 0.009,
+       "max": 0.224
+      },
+      "Normal": {
+       "n": 3,
+       "mean": 0.896,
+       "sd": 0.033,
+       "min": 0.85,
+       "max": 0.921
+      },
+      "OuterRace@6": {
+       "n": 3,
+       "mean": 0.572,
+       "sd": 0.043,
+       "min": 0.526,
+       "max": 0.629
+      }
+     }
+    },
+    "counts_main_pool": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 1,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 10,
+     "classwise_values_total": 12
+    }
+   }
+  }
+ }
+}
