@@ -1,0 +1,1605 @@
+{
+ "shap": "0.54.1",
+ "seeds": 3,
+ "models": [
+  "SVM-RBF",
+  "kNN5"
+ ],
+ "nsamples": 500,
+ "max_windows": 400,
+ "kernel_windows": 150,
+ "runs": {
+  "bearing set1->set2": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.174
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 64,
+      "shifted": 117
+     },
+     "global_noise_reference": 0.888,
+     "global_shap_rho": 0.235,
+     "top3": 0,
+     "global_perm_rho": -0.266,
+     "classwise_rho": {
+      "Normal": 0.85,
+      "InnerRace": 0.471,
+      "OuterRace": 0.606
+     },
+     "auroc_shap": 0.508,
+     "auroc_conf": 0.473,
+     "auroc_diff_ci": [
+      -0.068,
+      0.13
+     ],
+     "wrong": 102,
+     "missed_faults": 0,
+     "false_alarms": 46,
+     "confusion": [
+      [
+       1,
+       46,
+       0
+      ],
+      [
+       0,
+       47,
+       0
+      ],
+      [
+       0,
+       56,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.165
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 122
+     },
+     "global_noise_reference": 0.715,
+     "global_shap_rho": 0.171,
+     "top3": 0,
+     "global_perm_rho": -0.162,
+     "classwise_rho": {
+      "Normal": 0.432,
+      "InnerRace": 0.668,
+      "OuterRace": 0.703
+     },
+     "auroc_shap": 0.679,
+     "auroc_conf": 0.555,
+     "auroc_diff_ci": [
+      0.006,
+      0.233
+     ],
+     "wrong": 104,
+     "missed_faults": 0,
+     "false_alarms": 60,
+     "confusion": [
+      [
+       1,
+       60,
+       0
+      ],
+      [
+       0,
+       45,
+       0
+      ],
+      [
+       0,
+       44,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.164
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 115
+     },
+     "global_noise_reference": 0.832,
+     "global_shap_rho": 0.059,
+     "top3": 0,
+     "global_perm_rho": -0.409,
+     "classwise_rho": {
+      "Normal": 0.376,
+      "InnerRace": 0.609,
+      "OuterRace": 0.653
+     },
+     "auroc_shap": 0.64,
+     "auroc_conf": 0.57,
+     "auroc_diff_ci": [
+      -0.027,
+      0.173
+     ],
+     "wrong": 101,
+     "missed_faults": 0,
+     "false_alarms": 56,
+     "confusion": [
+      [
+       0,
+       56,
+       0
+      ],
+      [
+       0,
+       49,
+       0
+      ],
+      [
+       0,
+       45,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.248
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 64,
+      "shifted": 117
+     },
+     "global_noise_reference": 0.962,
+     "global_shap_rho": 0.418,
+     "top3": 1,
+     "global_perm_rho": 0.294,
+     "classwise_rho": {
+      "Normal": 0.732,
+      "InnerRace": 0.606,
+      "OuterRace": 0.697
+     },
+     "auroc_shap": 0.49,
+     "auroc_conf": 0.489,
+     "auroc_diff_ci": [
+      -0.15,
+      0.154
+     ],
+     "wrong": 103,
+     "missed_faults": 12,
+     "false_alarms": 35,
+     "confusion": [
+      [
+       12,
+       35,
+       0
+      ],
+      [
+       12,
+       35,
+       0
+      ],
+      [
+       0,
+       56,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.258
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 122
+     },
+     "global_noise_reference": 0.965,
+     "global_shap_rho": 0.132,
+     "top3": 0,
+     "global_perm_rho": 0.279,
+     "classwise_rho": {
+      "Normal": 0.429,
+      "InnerRace": 0.479,
+      "OuterRace": 0.726
+     },
+     "auroc_shap": 0.506,
+     "auroc_conf": 0.416,
+     "auroc_diff_ci": [
+      -0.078,
+      0.236
+     ],
+     "wrong": 99,
+     "missed_faults": 9,
+     "false_alarms": 46,
+     "confusion": [
+      [
+       15,
+       46,
+       0
+      ],
+      [
+       9,
+       36,
+       0
+      ],
+      [
+       0,
+       44,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 1.0,
+      "shifted": 0.294
+     },
+     "n_train": 3864,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 115
+     },
+     "global_noise_reference": 0.965,
+     "global_shap_rho": 0.118,
+     "top3": 0,
+     "global_perm_rho": 0.359,
+     "classwise_rho": {
+      "Normal": 0.432,
+      "InnerRace": 0.741,
+      "OuterRace": 0.753
+     },
+     "auroc_shap": 0.519,
+     "auroc_conf": 0.37,
+     "auroc_diff_ci": [
+      -0.022,
+      0.29
+     ],
+     "wrong": 92,
+     "missed_faults": 7,
+     "false_alarms": 40,
+     "confusion": [
+      [
+       16,
+       40,
+       0
+      ],
+      [
+       7,
+       42,
+       0
+      ],
+      [
+       0,
+       45,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ]
+  },
+  "bearing set2->set1": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 0.967,
+      "shifted": 0.187
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 124
+     },
+     "global_noise_reference": 0.968,
+     "global_shap_rho": 0.335,
+     "top3": 0,
+     "global_perm_rho": 0.054,
+     "classwise_rho": {
+      "Normal": 0.244,
+      "InnerRace": 0.562,
+      "OuterRace": 0.356
+     },
+     "auroc_shap": 0.646,
+     "auroc_conf": 0.516,
+     "auroc_diff_ci": [
+      -0.001,
+      0.257
+     ],
+     "wrong": 103,
+     "missed_faults": 98,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       44,
+       0,
+       0
+      ],
+      [
+       57,
+       3,
+       5
+      ],
+      [
+       41,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.985,
+      "shifted": 0.246
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 112
+     },
+     "global_noise_reference": 0.985,
+     "global_shap_rho": 0.382,
+     "top3": 0,
+     "global_perm_rho": -0.389,
+     "classwise_rho": {
+      "Normal": 0.185,
+      "InnerRace": 0.524,
+      "OuterRace": 0.182
+     },
+     "auroc_shap": 0.401,
+     "auroc_conf": 0.553,
+     "auroc_diff_ci": [
+      -0.269,
+      -0.015
+     ],
+     "wrong": 84,
+     "missed_faults": 79,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       63,
+       0,
+       0
+      ],
+      [
+       38,
+       3,
+       5
+      ],
+      [
+       41,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.987,
+      "shifted": 0.213
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 67,
+      "shifted": 116
+     },
+     "global_noise_reference": 0.968,
+     "global_shap_rho": 0.241,
+     "top3": 0,
+     "global_perm_rho": 0.128,
+     "classwise_rho": {
+      "Normal": 0.209,
+      "InnerRace": 0.371,
+      "OuterRace": 0.2
+     },
+     "auroc_shap": 0.556,
+     "auroc_conf": 0.55,
+     "auroc_diff_ci": [
+      -0.108,
+      0.12
+     ],
+     "wrong": 93,
+     "missed_faults": 85,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       55,
+       0,
+       0
+      ],
+      [
+       41,
+       2,
+       8
+      ],
+      [
+       44,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 0.954,
+      "shifted": 0.232
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 124
+     },
+     "global_noise_reference": 0.997,
+     "global_shap_rho": 0.485,
+     "top3": 1,
+     "global_perm_rho": -0.09,
+     "classwise_rho": {
+      "Normal": 0.653,
+      "InnerRace": 0.759,
+      "OuterRace": 0.374
+     },
+     "auroc_shap": 0.381,
+     "auroc_conf": 0.343,
+     "auroc_diff_ci": [
+      -0.09,
+      0.146
+     ],
+     "wrong": 104,
+     "missed_faults": 83,
+     "false_alarms": 8,
+     "confusion": [
+      [
+       36,
+       4,
+       4
+      ],
+      [
+       42,
+       10,
+       13
+      ],
+      [
+       41,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.977,
+      "shifted": 0.244
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 63,
+      "shifted": 112
+     },
+     "global_noise_reference": 0.982,
+     "global_shap_rho": 0.465,
+     "top3": 1,
+     "global_perm_rho": -0.461,
+     "classwise_rho": {
+      "Normal": 0.512,
+      "InnerRace": 0.653,
+      "OuterRace": 0.159
+     },
+     "auroc_shap": 0.341,
+     "auroc_conf": 0.505,
+     "auroc_diff_ci": [
+      -0.279,
+      -0.058
+     ],
+     "wrong": 94,
+     "missed_faults": 74,
+     "false_alarms": 13,
+     "confusion": [
+      [
+       50,
+       9,
+       4
+      ],
+      [
+       33,
+       6,
+       7
+      ],
+      [
+       41,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.967,
+      "shifted": 0.235
+     },
+     "n_train": 3870,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 67,
+      "shifted": 116
+     },
+     "global_noise_reference": 0.991,
+     "global_shap_rho": 0.541,
+     "top3": 1,
+     "global_perm_rho": -0.314,
+     "classwise_rho": {
+      "Normal": 0.597,
+      "InnerRace": 0.685,
+      "OuterRace": 0.318
+     },
+     "auroc_shap": 0.249,
+     "auroc_conf": 0.436,
+     "auroc_diff_ci": [
+      -0.282,
+      -0.08
+     ],
+     "wrong": 97,
+     "missed_faults": 74,
+     "false_alarms": 7,
+     "confusion": [
+      [
+       48,
+       5,
+       2
+      ],
+      [
+       30,
+       5,
+       16
+      ],
+      [
+       44,
+       0,
+       0
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ]
+  },
+  "condition N15_M07_F10->other": {
+   "SVM-RBF": [
+    {
+     "macro_f1": {
+      "in-domain": 0.979,
+      "shifted": 0.719
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 128
+     },
+     "global_noise_reference": 0.909,
+     "global_shap_rho": 0.938,
+     "top3": 3,
+     "global_perm_rho": 0.364,
+     "classwise_rho": {
+      "Normal": 0.932,
+      "InnerRace": 0.929,
+      "OuterRace": 0.865
+     },
+     "auroc_shap": 0.586,
+     "auroc_conf": 0.803,
+     "auroc_diff_ci": [
+      -0.367,
+      -0.119
+     ],
+     "wrong": 40,
+     "missed_faults": 32,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       55,
+       0,
+       0
+      ],
+      [
+       18,
+       23,
+       8
+      ],
+      [
+       14,
+       0,
+       32
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.987,
+      "shifted": 0.686
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 117
+     },
+     "global_noise_reference": 0.897,
+     "global_shap_rho": 0.9,
+     "top3": 3,
+     "global_perm_rho": 0.442,
+     "classwise_rho": {
+      "Normal": 0.779,
+      "InnerRace": 0.835,
+      "OuterRace": 0.532
+     },
+     "auroc_shap": 0.761,
+     "auroc_conf": 0.841,
+     "auroc_diff_ci": [
+      -0.171,
+      0.003
+     ],
+     "wrong": 45,
+     "missed_faults": 32,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       50,
+       0,
+       0
+      ],
+      [
+       17,
+       23,
+       12
+      ],
+      [
+       15,
+       1,
+       32
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.986,
+      "shifted": 0.669
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 122
+     },
+     "global_noise_reference": 0.959,
+     "global_shap_rho": 0.712,
+     "top3": 3,
+     "global_perm_rho": 0.589,
+     "classwise_rho": {
+      "Normal": 0.674,
+      "InnerRace": 0.815,
+      "OuterRace": 0.779
+     },
+     "auroc_shap": 0.697,
+     "auroc_conf": 0.814,
+     "auroc_diff_ci": [
+      -0.214,
+      -0.012
+     ],
+     "wrong": 49,
+     "missed_faults": 42,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       47,
+       0,
+       0
+      ],
+      [
+       18,
+       29,
+       6
+      ],
+      [
+       24,
+       1,
+       25
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ],
+   "kNN5": [
+    {
+     "macro_f1": {
+      "in-domain": 0.979,
+      "shifted": 0.775
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 128
+     },
+     "global_noise_reference": 0.953,
+     "global_shap_rho": 0.671,
+     "top3": 1,
+     "global_perm_rho": 0.423,
+     "classwise_rho": {
+      "Normal": 0.809,
+      "InnerRace": 0.85,
+      "OuterRace": 0.694
+     },
+     "auroc_shap": 0.435,
+     "auroc_conf": 0.614,
+     "auroc_diff_ci": [
+      -0.314,
+      -0.077
+     ],
+     "wrong": 32,
+     "missed_faults": 25,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       55,
+       0,
+       0
+      ],
+      [
+       17,
+       25,
+       7
+      ],
+      [
+       8,
+       0,
+       38
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.974,
+      "shifted": 0.819
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 117
+     },
+     "global_noise_reference": 0.947,
+     "global_shap_rho": 0.456,
+     "top3": 2,
+     "global_perm_rho": 0.626,
+     "classwise_rho": {
+      "Normal": 0.665,
+      "InnerRace": 0.932,
+      "OuterRace": 0.662
+     },
+     "auroc_shap": 0.682,
+     "auroc_conf": 0.6,
+     "auroc_diff_ci": [
+      -0.101,
+      0.234
+     ],
+     "wrong": 26,
+     "missed_faults": 19,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       50,
+       0,
+       0
+      ],
+      [
+       17,
+       29,
+       6
+      ],
+      [
+       2,
+       1,
+       45
+      ]
+     ],
+     "windows_scored": 150
+    },
+    {
+     "macro_f1": {
+      "in-domain": 0.986,
+      "shifted": 0.8
+     },
+     "n_train": 1932,
+     "n_windows": {
+      "in-domain": 150,
+      "shifted": 150
+     },
+     "n_recordings": {
+      "in-domain": 36,
+      "shifted": 122
+     },
+     "global_noise_reference": 0.962,
+     "global_shap_rho": 0.526,
+     "top3": 2,
+     "global_perm_rho": 0.432,
+     "classwise_rho": {
+      "Normal": 0.412,
+      "InnerRace": 0.906,
+      "OuterRace": 0.497
+     },
+     "auroc_shap": 0.543,
+     "auroc_conf": 0.577,
+     "auroc_diff_ci": [
+      -0.172,
+      0.113
+     ],
+     "wrong": 30,
+     "missed_faults": 25,
+     "false_alarms": 0,
+     "confusion": [
+      [
+       47,
+       0,
+       0
+      ],
+      [
+       16,
+       33,
+       4
+      ],
+      [
+       9,
+       1,
+       40
+      ]
+     ],
+     "windows_scored": 150
+    }
+   ]
+  }
+ },
+ "summary": {
+  "bearing set1->set2": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.168,
+      "sd": 0.004,
+      "min": 0.164,
+      "max": 0.174
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.812,
+     "sd": 0.072,
+     "min": 0.715,
+     "max": 0.888
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.155,
+     "sd": 0.073,
+     "min": 0.059,
+     "max": 0.235
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": -0.279,
+     "sd": 0.101,
+     "min": -0.409,
+     "max": -0.162
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.609,
+     "sd": 0.073,
+     "min": 0.508,
+     "max": 0.679
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.533,
+     "sd": 0.043,
+     "min": 0.473,
+     "max": 0.57
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 102.333,
+     "sd": 1.247,
+     "min": 101.0,
+     "max": 104.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 54.0,
+     "sd": 5.888,
+     "min": 46.0,
+     "max": 60.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.583,
+      "sd": 0.083,
+      "min": 0.471,
+      "max": 0.668
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.553,
+      "sd": 0.211,
+      "min": 0.376,
+      "max": 0.85
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.654,
+      "sd": 0.04,
+      "min": 0.606,
+      "max": 0.703
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 0,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 1,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 9
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.267,
+      "sd": 0.02,
+      "min": 0.248,
+      "max": 0.294
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.964,
+     "sd": 0.001,
+     "min": 0.962,
+     "max": 0.965
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.223,
+     "sd": 0.138,
+     "min": 0.118,
+     "max": 0.418
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": 0.311,
+     "sd": 0.035,
+     "min": 0.279,
+     "max": 0.359
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.505,
+     "sd": 0.012,
+     "min": 0.49,
+     "max": 0.519
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.425,
+     "sd": 0.049,
+     "min": 0.37,
+     "max": 0.489
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 98.0,
+     "sd": 4.546,
+     "min": 92.0,
+     "max": 103.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 9.333,
+     "sd": 2.055,
+     "min": 7.0,
+     "max": 12.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 40.333,
+     "sd": 4.497,
+     "min": 35.0,
+     "max": 46.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.609,
+      "sd": 0.107,
+      "min": 0.479,
+      "max": 0.741
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.531,
+      "sd": 0.142,
+      "min": 0.429,
+      "max": 0.732
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.725,
+      "sd": 0.023,
+      "min": 0.697,
+      "max": 0.753
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 0,
+     "seeds_not_distinguishable": 3,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 9
+    }
+   }
+  },
+  "bearing set2->set1": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.98,
+      "sd": 0.009,
+      "min": 0.967,
+      "max": 0.987
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.215,
+      "sd": 0.024,
+      "min": 0.187,
+      "max": 0.246
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.974,
+     "sd": 0.008,
+     "min": 0.968,
+     "max": 0.985
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.319,
+     "sd": 0.059,
+     "min": 0.241,
+     "max": 0.382
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": -0.069,
+     "sd": 0.228,
+     "min": -0.389,
+     "max": 0.128
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.534,
+     "sd": 0.101,
+     "min": 0.401,
+     "max": 0.646
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.54,
+     "sd": 0.017,
+     "min": 0.516,
+     "max": 0.553
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 93.333,
+     "sd": 7.76,
+     "min": 84.0,
+     "max": 103.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 87.333,
+     "sd": 7.93,
+     "min": 79.0,
+     "max": 98.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.486,
+      "sd": 0.083,
+      "min": 0.371,
+      "max": 0.562
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.213,
+      "sd": 0.024,
+      "min": 0.185,
+      "max": 0.244
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.246,
+      "sd": 0.078,
+      "min": 0.182,
+      "max": 0.356
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 1,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 9
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.966,
+      "sd": 0.009,
+      "min": 0.954,
+      "max": 0.977
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.237,
+      "sd": 0.005,
+      "min": 0.232,
+      "max": 0.244
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.99,
+     "sd": 0.006,
+     "min": 0.982,
+     "max": 0.997
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.497,
+     "sd": 0.032,
+     "min": 0.465,
+     "max": 0.541
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": -0.288,
+     "sd": 0.153,
+     "min": -0.461,
+     "max": -0.09
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.324,
+     "sd": 0.055,
+     "min": 0.249,
+     "max": 0.381
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.428,
+     "sd": 0.066,
+     "min": 0.343,
+     "max": 0.505
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 98.333,
+     "sd": 4.19,
+     "min": 94.0,
+     "max": 104.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 77.0,
+     "sd": 4.243,
+     "min": 74.0,
+     "max": 83.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 9.333,
+     "sd": 2.625,
+     "min": 7.0,
+     "max": 13.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.699,
+      "sd": 0.044,
+      "min": 0.653,
+      "max": 0.759
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.587,
+      "sd": 0.058,
+      "min": 0.512,
+      "max": 0.653
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.284,
+      "sd": 0.091,
+      "min": 0.159,
+      "max": 0.374
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 3,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 2,
+     "seeds_not_distinguishable": 1,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 9,
+     "classwise_values_total": 9
+    }
+   }
+  },
+  "condition N15_M07_F10->other": {
+   "SVM-RBF": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.984,
+      "sd": 0.004,
+      "min": 0.979,
+      "max": 0.987
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.691,
+      "sd": 0.021,
+      "min": 0.669,
+      "max": 0.719
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.922,
+     "sd": 0.027,
+     "min": 0.897,
+     "max": 0.959
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.85,
+     "sd": 0.099,
+     "min": 0.712,
+     "max": 0.938
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": 0.465,
+     "sd": 0.093,
+     "min": 0.364,
+     "max": 0.589
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.681,
+     "sd": 0.072,
+     "min": 0.586,
+     "max": 0.761
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.819,
+     "sd": 0.016,
+     "min": 0.803,
+     "max": 0.841
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 44.667,
+     "sd": 3.682,
+     "min": 40.0,
+     "max": 49.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 35.333,
+     "sd": 4.714,
+     "min": 32.0,
+     "max": 42.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.86,
+      "sd": 0.05,
+      "min": 0.815,
+      "max": 0.929
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.795,
+      "sd": 0.106,
+      "min": 0.674,
+      "max": 0.932
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.725,
+      "sd": 0.141,
+      "min": 0.532,
+      "max": 0.865
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 0,
+     "seeds_global_rho_above_0.89": 2,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 2,
+     "seeds_not_distinguishable": 1,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 7,
+     "classwise_values_total": 9
+    }
+   },
+   "kNN5": {
+    "seeds": 3,
+    "macro_f1": {
+     "in-domain": {
+      "n": 3,
+      "mean": 0.98,
+      "sd": 0.005,
+      "min": 0.974,
+      "max": 0.986
+     },
+     "shifted": {
+      "n": 3,
+      "mean": 0.798,
+      "sd": 0.018,
+      "min": 0.775,
+      "max": 0.819
+     }
+    },
+    "global_noise_reference": {
+     "n": 3,
+     "mean": 0.954,
+     "sd": 0.006,
+     "min": 0.947,
+     "max": 0.962
+    },
+    "global_shap_rho": {
+     "n": 3,
+     "mean": 0.551,
+     "sd": 0.09,
+     "min": 0.456,
+     "max": 0.671
+    },
+    "global_perm_rho": {
+     "n": 3,
+     "mean": 0.494,
+     "sd": 0.094,
+     "min": 0.423,
+     "max": 0.626
+    },
+    "auroc_shap": {
+     "n": 3,
+     "mean": 0.553,
+     "sd": 0.101,
+     "min": 0.435,
+     "max": 0.682
+    },
+    "auroc_conf": {
+     "n": 3,
+     "mean": 0.597,
+     "sd": 0.015,
+     "min": 0.577,
+     "max": 0.614
+    },
+    "wrong": {
+     "n": 3,
+     "mean": 29.333,
+     "sd": 2.494,
+     "min": 26.0,
+     "max": 32.0
+    },
+    "missed_faults": {
+     "n": 3,
+     "mean": 23.0,
+     "sd": 2.828,
+     "min": 19.0,
+     "max": 25.0
+    },
+    "false_alarms": {
+     "n": 3,
+     "mean": 0.0,
+     "sd": 0.0,
+     "min": 0.0,
+     "max": 0.0
+    },
+    "classwise_rho": {
+     "InnerRace": {
+      "n": 3,
+      "mean": 0.896,
+      "sd": 0.034,
+      "min": 0.85,
+      "max": 0.932
+     },
+     "Normal": {
+      "n": 3,
+      "mean": 0.629,
+      "sd": 0.164,
+      "min": 0.412,
+      "max": 0.809
+     },
+     "OuterRace": {
+      "n": 3,
+      "mean": 0.618,
+      "sd": 0.086,
+      "min": 0.497,
+      "max": 0.694
+     }
+    },
+    "counts": {
+     "seeds_f1_below_0.6": 0,
+     "seeds_global_rho_above_0.89": 0,
+     "seeds_with_missed_faults": 3,
+     "seeds_shap_flag_worse": 1,
+     "seeds_not_distinguishable": 2,
+     "seeds_shap_flag_better": 0,
+     "classwise_values_below_0.90": 7,
+     "classwise_values_total": 9
+    }
+   }
+  }
+ }
+}
