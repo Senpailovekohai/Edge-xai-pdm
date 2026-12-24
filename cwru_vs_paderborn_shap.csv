@@ -1,0 +1,6 @@
+model,cwru_macro_f1_load3,spearman_rho,top3_shared,cwru_top3,paderborn_top3
+RandomForest,0.899,0.676,1,std | spec_centroid | band1,band2 | rms | spec_centroid
+XGBoost,0.627,0.771,1,band0 | band1 | band2,rms | band1 | band3
+HistGB,0.762,0.688,2,spec_centroid | rms | band2,rms | band2 | peak_freq
+SVM-RBF,0.979,0.521,1,band1 | rms | std,band1 | band2 | shape
+kNN5,0.989,0.535,2,band1 | band2 | rms,band1 | peak_freq | band2

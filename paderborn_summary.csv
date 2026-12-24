@@ -1,0 +1,16 @@
+split,fold,model,seed,macro_f1,recall_Normal,recall_InnerRace,recall_OuterRace,n_train,n_test,fit_s,predict_ms_per_window,shap_ms_per_window,shap_windows
+recording,rec1-14 -> rec15-20,RandomForest,0,0.991,1.0,0.99,0.983,7734,3319,0.3,0.0092,1.702,400
+recording,rec1-14 -> rec15-20,XGBoost,0,0.993,1.0,0.992,0.986,7734,3319,0.37,0.0013,0.178,400
+recording,rec1-14 -> rec15-20,HistGB,0,0.994,1.0,0.995,0.986,7734,3319,2.76,0.0065,1.435,400
+recording,rec1-14 -> rec15-20,SVM-RBF,0,0.988,0.999,0.983,0.982,7734,3319,0.88,0.0427,294.635,150
+recording,rec1-14 -> rec15-20,kNN5,0,0.987,0.999,0.984,0.979,7734,3319,0.01,0.0113,70.391,150
+bearing,"K001,KI04,KA04 -> rest",RandomForest,0,0.21,0.018,0.973,0.0,5522,5531,0.25,0.0081,,
+bearing,"K001,KI04,KA04 -> rest",XGBoost,0,0.205,0.009,0.999,0.0,5522,5531,0.12,0.0007,,
+bearing,"K001,KI04,KA04 -> rest",HistGB,0,0.204,0.005,0.993,0.0,5522,5531,0.44,0.0044,,
+bearing,"K001,KI04,KA04 -> rest",SVM-RBF,0,0.196,0.044,0.998,0.0,5522,5531,0.23,0.0116,,
+bearing,"K001,KI04,KA04 -> rest",kNN5,0,0.242,0.247,0.702,0.0,5522,5531,0.0,0.0066,,
+bearing,"K002,KI14,KA15 -> rest",RandomForest,0,0.223,0.379,0.234,0.0,5531,5522,0.26,0.0097,,
+bearing,"K002,KI14,KA15 -> rest",XGBoost,0,0.221,0.361,0.241,0.0,5531,5522,0.16,0.0008,,
+bearing,"K002,KI14,KA15 -> rest",HistGB,0,0.119,0.378,0.026,0.0,5531,5522,0.69,0.0053,,
+bearing,"K002,KI14,KA15 -> rest",SVM-RBF,0,0.234,0.996,0.098,0.0,5531,5522,0.78,0.0487,,
+bearing,"K002,KI14,KA15 -> rest",kNN5,0,0.225,0.791,0.128,0.0,5531,5522,0.0,0.007,,

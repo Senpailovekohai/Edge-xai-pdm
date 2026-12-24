@@ -1,0 +1,1345 @@
+{
+  "shap": "0.53.0",
+  "max_windows": 400,
+  "shared_normal": false,
+  "directions": {
+    "7->14": {
+      "train_windows": 886,
+      "pool_windows": {
+        "in-domain": 400,
+        "shifted (all loads)": 400,
+        "shifted (load 3)": 400
+      },
+      "pool_recordings": {
+        "in-domain": 4,
+        "shifted (all loads)": 13,
+        "shifted (load 3)": 4
+      },
+      "models": {
+        "RandomForest": {
+          "macro_f1": {
+            "in-domain": 1.0,
+            "shifted (all loads)": 0.386,
+            "shifted (load 3)": 0.425
+          },
+          "global_noise_reference_fault_windows": 1.0,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.988,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.499
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.976,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.068
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 1.0,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.574,
+                  "top3_overlap": 0,
+                  "noise_reference": 0.988,
+                  "windows": [
+                    56,
+                    106
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.906,
+                  "top3_overlap": 2,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.782,
+                  "top3_overlap": 2,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 214,
+                "wrong_that_are_fault_predicted_as_normal": 87,
+                "mean_similarity_correct": 0.736,
+                "mean_similarity_wrong": 0.482,
+                "auroc_shap_similarity": 0.745,
+                "auroc_confidence": 0.744,
+                "auroc_diff_95ci_by_recording": [
+                  -0.075,
+                  0.116
+                ],
+                "predicted_fault_only": {
+                  "windows": 216,
+                  "wrong": 127,
+                  "auroc_shap_similarity": 0.346,
+                  "auroc_confidence": 0.48
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.985,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.032
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.976,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.122
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 1.0,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.65,
+                  "top3_overlap": 0,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    56,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.844,
+                  "top3_overlap": 2,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    56
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.838,
+                  "top3_overlap": 2,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 125,
+                "wrong_that_are_fault_predicted_as_normal": 51,
+                "mean_similarity_correct": 0.919,
+                "mean_similarity_wrong": 0.497,
+                "auroc_shap_similarity": 0.923,
+                "auroc_confidence": 0.912,
+                "auroc_diff_95ci_by_recording": [
+                  -0.274,
+                  0.364
+                ],
+                "predicted_fault_only": {
+                  "windows": 121,
+                  "wrong": 74,
+                  "auroc_shap_similarity": 0.289,
+                  "auroc_confidence": 0.535
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                97,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                45,
+                61,
+                0
+              ],
+              [
+                7,
+                46,
+                44,
+                0
+              ],
+              [
+                80,
+                0,
+                20,
+                0
+              ]
+            ]
+          }
+        },
+        "XGBoost": {
+          "macro_f1": {
+            "in-domain": 1.0,
+            "shifted (all loads)": 0.386,
+            "shifted (load 3)": 0.329
+          },
+          "global_noise_reference_fault_windows": 0.997,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.994,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.043
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.976,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": -0.555
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.997,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.969,
+                  "top3_overlap": 2,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    56,
+                    106
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.965,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.99,
+                  "windows": [
+                    58,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 1.0,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 227,
+                "wrong_that_are_fault_predicted_as_normal": 16,
+                "mean_similarity_correct": 0.266,
+                "mean_similarity_wrong": 0.637,
+                "auroc_shap_similarity": 0.41,
+                "auroc_confidence": 0.779,
+                "auroc_diff_95ci_by_recording": [
+                  -0.589,
+                  -0.076
+                ],
+                "predicted_fault_only": {
+                  "windows": 287,
+                  "wrong": 211,
+                  "auroc_shap_similarity": 0.131,
+                  "auroc_confidence": 0.472
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.997,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.258
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.979,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": -0.301
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.997,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.984,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    56,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.965,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    56
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 1.0,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 146,
+                "wrong_that_are_fault_predicted_as_normal": 22,
+                "mean_similarity_correct": 0.773,
+                "mean_similarity_wrong": 0.536,
+                "auroc_shap_similarity": 0.511,
+                "auroc_confidence": 0.972,
+                "auroc_diff_95ci_by_recording": [
+                  -0.806,
+                  -0.018
+                ],
+                "predicted_fault_only": {
+                  "windows": 150,
+                  "wrong": 124,
+                  "auroc_shap_similarity": 0.355,
+                  "auroc_confidence": 0.714
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                97,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                61,
+                29,
+                12
+              ],
+              [
+                12,
+                70,
+                15,
+                0
+              ],
+              [
+                0,
+                12,
+                88,
+                0
+              ]
+            ]
+          }
+        },
+        "HistGB": {
+          "macro_f1": {
+            "in-domain": 1.0,
+            "shifted (all loads)": 0.299,
+            "shifted (load 3)": 0.31
+          },
+          "global_noise_reference_fault_windows": 0.994,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.994,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": 0.249
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.994,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.533
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.991,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    228,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.988,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    56,
+                    106
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.979,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.985,
+                  "windows": [
+                    58,
+                    97
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.788,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.994,
+                  "windows": [
+                    58,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 278,
+                "wrong_that_are_fault_predicted_as_normal": 3,
+                "mean_similarity_correct": 0.94,
+                "mean_similarity_wrong": 0.897,
+                "auroc_shap_similarity": 0.795,
+                "auroc_confidence": 0.893,
+                "auroc_diff_95ci_by_recording": [
+                  -0.302,
+                  0.184
+                ],
+                "predicted_fault_only": {
+                  "windows": 300,
+                  "wrong": 275,
+                  "auroc_shap_similarity": 0.477,
+                  "auroc_confidence": 0.473
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.997,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.813
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.985,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.705
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.991,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.994,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.994,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    56,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.982,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.979,
+                  "windows": [
+                    58,
+                    56
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.768,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    58
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 152,
+                "wrong_that_are_fault_predicted_as_normal": 2,
+                "mean_similarity_correct": 0.992,
+                "mean_similarity_wrong": 0.921,
+                "auroc_shap_similarity": 0.746,
+                "auroc_confidence": 0.956,
+                "auroc_diff_95ci_by_recording": [
+                  -0.578,
+                  0.557
+                ],
+                "predicted_fault_only": {
+                  "windows": 170,
+                  "wrong": 150,
+                  "auroc_shap_similarity": 0.848,
+                  "auroc_confidence": 0.445
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                97,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                95,
+                0
+              ],
+              [
+                3,
+                80,
+                14,
+                0
+              ],
+              [
+                0,
+                100,
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "14->7": {
+      "train_windows": 886,
+      "pool_windows": {
+        "in-domain": 400,
+        "shifted (all loads)": 400,
+        "shifted (load 3)": 400
+      },
+      "pool_recordings": {
+        "in-domain": 4,
+        "shifted (all loads)": 13,
+        "shifted (load 3)": 4
+      },
+      "models": {
+        "RandomForest": {
+          "macro_f1": {
+            "in-domain": 0.732,
+            "shifted (all loads)": 0.381,
+            "shifted (load 3)": 0.369
+          },
+          "global_noise_reference_fault_windows": 0.985,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.965,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.239
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.971,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": -0.025
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.979,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.768,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    103
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.685,
+                  "top3_overlap": 1,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    107
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.688,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.991,
+                  "windows": [
+                    56,
+                    90
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 194,
+                "wrong_that_are_fault_predicted_as_normal": 0,
+                "mean_similarity_correct": 0.709,
+                "mean_similarity_wrong": 0.521,
+                "auroc_shap_similarity": 0.725,
+                "auroc_confidence": 0.502,
+                "auroc_diff_95ci_by_recording": [
+                  0.043,
+                  0.651
+                ],
+                "predicted_fault_only": {
+                  "windows": 300,
+                  "wrong": 194,
+                  "auroc_shap_similarity": 0.469,
+                  "auroc_confidence": 0.04
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.985,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": null
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.976,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": null
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.982,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.776,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.988,
+                  "windows": [
+                    58,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.753,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.991,
+                  "windows": [
+                    58,
+                    54
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.626,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.991,
+                  "windows": [
+                    56,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 118,
+                "wrong_that_are_fault_predicted_as_normal": 0,
+                "mean_similarity_correct": 0.913,
+                "mean_similarity_wrong": 0.53,
+                "auroc_shap_similarity": 0.901,
+                "auroc_confidence": 0.807,
+                "auroc_diff_95ci_by_recording": [
+                  -0.003,
+                  0.945
+                ],
+                "predicted_fault_only": {
+                  "windows": 172,
+                  "wrong": 118,
+                  "auroc_shap_similarity": 0.496,
+                  "auroc_confidence": 0.024
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                100,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                103,
+                0
+              ],
+              [
+                0,
+                0,
+                106,
+                1
+              ],
+              [
+                0,
+                0,
+                90,
+                0
+              ]
+            ]
+          }
+        },
+        "XGBoost": {
+          "macro_f1": {
+            "in-domain": 0.704,
+            "shifted (all loads)": 0.549,
+            "shifted (load 3)": 0.609
+          },
+          "global_noise_reference_fault_windows": 0.997,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.979,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": 0.086
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.988,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": 0.244
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.993,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.99,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    103
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.926,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    107
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.896,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    56,
+                    90
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 161,
+                "wrong_that_are_fault_predicted_as_normal": 45,
+                "mean_similarity_correct": 0.472,
+                "mean_similarity_wrong": 0.234,
+                "auroc_shap_similarity": 0.575,
+                "auroc_confidence": 0.43,
+                "auroc_diff_95ci_by_recording": [
+                  -0.108,
+                  0.561
+                ],
+                "predicted_fault_only": {
+                  "windows": 255,
+                  "wrong": 116,
+                  "auroc_shap_similarity": 0.577,
+                  "auroc_confidence": 0.091
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.988,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.003
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.991,
+                  "shap_top3_overlap": 2,
+                  "perm_rank_corr": 0.361
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.993,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.987,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    58,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.837,
+                  "top3_overlap": 1,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    54
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.896,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    56,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 78,
+                "wrong_that_are_fault_predicted_as_normal": 18,
+                "mean_similarity_correct": 0.662,
+                "mean_similarity_wrong": 0.492,
+                "auroc_shap_similarity": 0.362,
+                "auroc_confidence": 0.24,
+                "auroc_diff_95ci_by_recording": [
+                  -0.007,
+                  0.868
+                ],
+                "predicted_fault_only": {
+                  "windows": 154,
+                  "wrong": 60,
+                  "auroc_shap_similarity": 0.549,
+                  "auroc_confidence": 0.011
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                100,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                103,
+                0
+              ],
+              [
+                45,
+                0,
+                62,
+                0
+              ],
+              [
+                0,
+                13,
+                0,
+                77
+              ]
+            ]
+          }
+        },
+        "HistGB": {
+          "macro_f1": {
+            "in-domain": 0.715,
+            "shifted (all loads)": 0.57,
+            "shifted (load 3)": 0.563
+          },
+          "global_noise_reference_fault_windows": 0.997,
+          "shifted": {
+            "shifted (all loads)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.921,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.819
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.912,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": -0.362
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.979,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    228,
+                    100
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.944,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    103
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.803,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.994,
+                  "windows": [
+                    58,
+                    107
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.824,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.979,
+                  "windows": [
+                    56,
+                    90
+                  ],
+                  "recordings": [
+                    1,
+                    4
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 153,
+                "wrong_that_are_fault_predicted_as_normal": 0,
+                "mean_similarity_correct": 0.402,
+                "mean_similarity_wrong": 0.594,
+                "auroc_shap_similarity": 0.584,
+                "auroc_confidence": 0.516,
+                "auroc_diff_95ci_by_recording": [
+                  -0.055,
+                  0.263
+                ],
+                "predicted_fault_only": {
+                  "windows": 337,
+                  "wrong": 153,
+                  "auroc_shap_similarity": 0.442,
+                  "auroc_confidence": 0.383
+                }
+              }
+            },
+            "shifted (load 3)": {
+              "global": {
+                "all windows": {
+                  "shap_rank_corr": 0.959,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.585
+                },
+                "fault windows only": {
+                  "shap_rank_corr": 0.903,
+                  "shap_top3_overlap": 3,
+                  "perm_rank_corr": 0.439
+                }
+              },
+              "class_wise": {
+                "Normal": {
+                  "rank_corr": 0.979,
+                  "top3_overlap": 3,
+                  "noise_reference": 1.0,
+                  "windows": [
+                    228,
+                    228
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "InnerRace": {
+                  "rank_corr": 0.959,
+                  "top3_overlap": 3,
+                  "noise_reference": 0.997,
+                  "windows": [
+                    58,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "Ball": {
+                  "rank_corr": 0.762,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.982,
+                  "windows": [
+                    58,
+                    54
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                },
+                "OuterRace@6": {
+                  "rank_corr": 0.871,
+                  "top3_overlap": 2,
+                  "noise_reference": 0.988,
+                  "windows": [
+                    56,
+                    59
+                  ],
+                  "recordings": [
+                    1,
+                    1
+                  ]
+                }
+              },
+              "single_window": {
+                "windows": 400,
+                "wrong": 132,
+                "wrong_that_are_fault_predicted_as_normal": 0,
+                "mean_similarity_correct": 0.769,
+                "mean_similarity_wrong": 0.653,
+                "auroc_shap_similarity": 0.801,
+                "auroc_confidence": 0.636,
+                "auroc_diff_95ci_by_recording": [
+                  -0.01,
+                  0.47
+                ],
+                "predicted_fault_only": {
+                  "windows": 244,
+                  "wrong": 132,
+                  "auroc_shap_similarity": 0.523,
+                  "auroc_confidence": 0.421
+                }
+              }
+            }
+          },
+          "confusion_shifted_all_loads": {
+            "labels": [
+              "Normal",
+              "InnerRace",
+              "Ball",
+              "OuterRace@6"
+            ],
+            "rows_true_cols_pred": [
+              [
+                63,
+                0,
+                37,
+                0
+              ],
+              [
+                0,
+                0,
+                103,
+                0
+              ],
+              [
+                0,
+                0,
+                107,
+                0
+              ],
+              [
+                0,
+                0,
+                13,
+                77
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

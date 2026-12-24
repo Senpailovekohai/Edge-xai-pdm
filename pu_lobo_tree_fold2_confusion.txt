@@ -1,0 +1,30 @@
+source: pu_lobo_tree.json   fold 2   held-out bearings: K002 KI14 KA15
+rows = true class (= held-out bearing); columns = predicted class; windows summed over seeds
+
+RandomForest  (10 seeds)
+  bearing  true                   Normal          InnerRace          OuterRace   majority prediction
+  K002     Normal        260 (19.7%)        37 ( 2.8%)      1020 (77.4%)      OuterRace
+  KI14     InnerRace     790 (59.5%)       375 (28.3%)       162 (12.2%)      Normal
+  KA15     OuterRace    1180 (87.0%)       138 (10.2%)        38 ( 2.8%)      Normal
+    K002: per-seed majority prediction counts {'OuterRace': 10}
+    KI14: per-seed majority prediction counts {'Normal': 10}
+    KA15: per-seed majority prediction counts {'Normal': 10}
+
+XGBoost  (10 seeds)
+  bearing  true                   Normal          InnerRace          OuterRace   majority prediction
+  K002     Normal        211 (16.0%)       124 ( 9.4%)       982 (74.6%)      OuterRace
+  KI14     InnerRace     898 (67.7%)       389 (29.3%)        40 ( 3.0%)      Normal
+  KA15     OuterRace    1070 (78.9%)       162 (11.9%)       124 ( 9.1%)      Normal
+    K002: per-seed majority prediction counts {'OuterRace': 10}
+    KI14: per-seed majority prediction counts {'Normal': 10}
+    KA15: per-seed majority prediction counts {'Normal': 10}
+
+HistGB  (10 seeds)
+  bearing  true                   Normal          InnerRace          OuterRace   majority prediction
+  K002     Normal        279 (21.2%)        63 ( 4.8%)       975 (74.0%)      OuterRace
+  KI14     InnerRace     647 (48.8%)       585 (44.1%)        95 ( 7.2%)      Normal
+  KA15     OuterRace     957 (70.6%)       264 (19.5%)       135 (10.0%)      Normal
+    K002: per-seed majority prediction counts {'OuterRace': 10}
+    KI14: per-seed majority prediction counts {'Normal': 6, 'InnerRace': 4}
+    KA15: per-seed majority prediction counts {'Normal': 10}
+
